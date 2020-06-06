@@ -24,11 +24,10 @@
                 line-height: 30px;
                 text-transform: uppercase;
                 text-align: center;
-                margin: 2% auto;
             }
         </style>
         <script>
-            function toggleMenu(){
+            function toggleMenu(control){
                 var toggleMenu1 = document.getElementById("toggleMenu1");
                 if(toggleMenu1.classList.contains('d-none')){
                     toggleMenu1.classList.remove('d-none')
@@ -59,35 +58,38 @@
               </li>
             </ul>
             <ul class="navbar-nav ">
-                <li class="nav-item active d-none d-sm-flex" style="display: inline-flex;border: #ffe007 1px solid;">
-                    <i class="fa fa-phone" style="margin-top: 8px;margin-left: 10px;font-size: 26px;" aria-hidden="true"></i>
-                    <a class="nav-link navigation-link" href="#">Contact Us</a>
+                <li class="nav-item active d-none d-sm-flex" style="display: inline-flex;width:170px">
+                    <a style="margin: 5%;color: gray;" href="#" onclick="toggleMenu(true)"><i class="fa fa-bars" style="font-size: 26px;" aria-hidden="true"></i></a>
+                    <div style="display: inline-flex;border: #ffe007 1px solid;">
+                    <i class="fa fa-phone" style="margin-top: 8px;margin-left: 5px;margin-right:5px;font-size: 26px;" aria-hidden="true"></i>
+                    <a class="nav-link navigation-link" href="#" style="margin-right: 5px;">Contact Us</a>
+                    </div>
                 </li>
-                <li class="nav-item active d-xs-flex d-sm-none" style="display: inline-flex;margin: auto;">
-                    <a style="padding: 10%;color: gray;" href="#" onclick="toggleMenu()"><i class="fa fa-bars" style="font-size: 26px;" aria-hidden="true"></i></a>
-                    <a class="navigation-link" style="padding: 10%;" href="tel:+91987654321"><i class="fa fa-phone" style="font-size: 26px;" aria-hidden="true"></i></a>
-                    <a class="navigation-link" style="padding: 10%;" href="tel:+91987654321"><i class="fa fa-envelope" style="font-size: 22px;" aria-hidden="true"></i></a>
+                <li class="nav-item active d-xs-flex d-sm-none" style="display: inline-flex;width: 115px;">
+                    <a style="margin: 10%;color: gray;" href="#" onclick="toggleMenu(false)"><i class="fa fa-bars" style="font-size: 26px;" aria-hidden="true"></i></a>
+                    <a class="navigation-link" style="margin: 10%;" href="tel:+91987654321"><i class="fa fa-phone" style="font-size: 26px;" aria-hidden="true"></i></a>
+                    <a class="navigation-link" style="margin: 10%;" href="tel:+91987654321"><i class="fa fa-envelope" style="font-size: 22px;" aria-hidden="true"></i></a>
                 </li>
             </ul>
           </nav>
             
           <div class="container-fluid d-none d-md-block" style="background-image: url('images/head.jpg');height: 500px;background-size: cover;padding: 0px;">
             <div style="background:#6c757d61;height: 500px;">
-            <div style="position: relative;top:30%;text-align: center;">
+            <div style="position: relative;top:35%;text-align: center;">
                 <h2 style="color: aliceblue;">we design keeping you in mind...
 
                 </h2>
-                <div class="btn-custom" style="width: 20%;">Lets begin</div>
+                <div class="btn-custom" style="width: 20%;margin: 3% auto;">Lets begin</div>
             </div>
             </div>
             </div>
           <div class="container-fluid d-md-none d-sm-block " style="background-image: url('images/head-small.jpg');height: 300px;background-size: 100% 100%;padding: 0px;">
             <div style="background:#6c757d61;height: 300px;">
-                <div style="position: relative;top:36%;text-align: center;">
+                <div style="position: relative;top:40%;text-align: center;">
                     <h4 style="color: aliceblue;">we design keeping you in mind...
     
                     </h4>
-                    <div class="btn-custom" style="width: 40%;">Lets begin</div>
+                    <div class="btn-custom" style="width: 40%;margin: 10% auto;">Get in touch</div>
                 </div>
             </div>
             </div>
