@@ -6,7 +6,11 @@
         <title>Dwelling Interiorz</title>
         <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
         <style>
+            html {
+  scroll-behavior: smooth;
+}
             .navigation-link{
                 color: gray;
             }
@@ -47,7 +51,6 @@
                     toggleMenu2.classList.add('d-none')
                 }
             }
-
         </script>
     </head>
     <body style="background:#d6d6d6;">
@@ -57,7 +60,7 @@
                 <a class="navbar-brand" href="#" style="color: #ffe007;">Dwelling Interiorz</a>
               </li>
               <li id="toggleMenu1" class="nav-item d-none d-md-flex">
-                <a class="nav-link navigation-link" href="#">About Us</a>
+                <a class="nav-link navigation-link" href="#aboutUs">About Us</a>
               </li>
               <li id="toggleMenu2" class="nav-item d-none d-md-flex">
                 <a class="nav-link navigation-link" href="#">Works</a>
@@ -72,15 +75,15 @@
                     </div>
                 </li>
                 <li class="nav-item active d-xs-flex d-sm-none" style="display: inline-flex;width: 115px;">
-                    <a style="margin: 10%;color: gray;" href="#" onclick="toggleMenu(false)"><i class="fa fa-bars" style="font-size: 26px;" aria-hidden="true"></i></a>
+                    <a style="margin: 10%;color: gray;" onclick="toggleMenu(false)"><i class="fa fa-bars" style="font-size: 26px;" aria-hidden="true"></i></a>
                     <a class="navigation-link" style="margin: 10%;" href="tel:+91987654321"><i class="fa fa-phone" style="font-size: 26px;" aria-hidden="true"></i></a>
                     <a class="navigation-link" style="margin: 10%;" href="tel:+91987654321"><i class="fa fa-envelope" style="font-size: 22px;" aria-hidden="true"></i></a>
                 </li>
             </ul>
           </nav>
             
-          <div class="container-fluid d-none d-md-block" style="background-image: url('images/head.jpg');height: 500px;background-size: cover;padding: 0px;">
-            <div style="background:#6c757d61;height: 500px;">
+          <div class="container-fluid d-none d-md-block" style="background-image: url('images/head.jpg');height: 600px;background-size:cover;padding: 0px;">
+            <div style="background:#6c757d61;height: 600px;">
             <div style="position: relative;top:35%;text-align: center;">
                 <h2 style="color: aliceblue;">We design keeping you in mind...
 
@@ -89,15 +92,43 @@
             </div>
             </div>
             </div>
-          <div class="container-fluid d-md-none d-sm-block " style="background-image: url('images/head-small.jpg');height: 300px;background-size: 100% 100%;padding: 0px;">
-            <div style="background:#6c757d61;height: 300px;">
+          <div class="container-fluid d-md-none d-sm-block" style="padding:0px">
+            <div style="background-image: url('images/head-small.jpg');height: 400px;background-size: 100% 100%;padding: 0px;"></div>
+            <div style="background:#feffd1;height: 400px;">
                 <div style="position: relative;top:40%;text-align: center;">
-                    <h4 style="color: aliceblue;">We design keeping you in mind...
+                    <h4 style="color: black;">We design keeping you in mind...
     
                     </h4>
                     <div class="btn-custom"><i class="fa fa-handshake-o" aria-hidden="true"></i>&nbsp;&nbsp;&nbsp;Get in touch</div>
                 </div>
             </div>
+            </div>
+            <div id="aboutUs" class="container-fluid" style="background:white;">
+                <div class="row">
+                    <div class="col-xl-6 col-md-6" style="text-align:right;border-right: 1px solid gold;">
+                            <h1> About Us</h1>
+                            <br>
+                            <h3> Our Mission</h3>
+                            <br>
+                            <h4> Our Vision</h4>
+                    </div>
+                    <div class="col-xl-6 col-md-6">
+                        <ul style="list-style: bullet;">
+                            <br>
+                            <li>
+                                ABCD
+                            </li>
+                            <br>
+                            <li>
+                                ABCD
+                            </li>
+                            <br>
+                            <li>
+                                ABCD
+                            </li>
+                        </ul>
+                    </div>
+                </div>
             </div>
             </div>
 
