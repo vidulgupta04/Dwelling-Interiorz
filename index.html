@@ -41,10 +41,10 @@
                 <a class="navbar-brand" href="#" style="color: #ffe007;">Dwelling Interiorz</a>
               </li>
               <li id="toggleMenu1" class="nav-item d-none d-md-flex">
-                <a class="nav-link navigation-link" href="#aboutUs" onclick="toggleMenu(true)">About Us</a>
+                <a id="toggleLink1" class="nav-link navigation-link" href="#aboutUs" onclick="toggleMenu(true)">About Us</a>
               </li>
               <li id="toggleMenu2" class="nav-item d-none d-md-flex">
-                <a class="nav-link navigation-link" href="#works" onclick="toggleMenu(true)">Works</a>
+                <a id="toggleLink2" class="nav-link navigation-link" href="#works" onclick="toggleMenu(true)">Works</a>
               </li>
             </ul>
             <ul class="navbar-nav ">
@@ -111,6 +111,7 @@
                     </div>
                 </div>
             </div>
+            <div id="works"></div>
             </div>
 
           <footer style="position: relative;
@@ -137,9 +138,10 @@
                     toggleMenu2.classList.add('d-none')
                 }
             }
-            $("#toggleMenu1").click(function() {
+            $("#toggleLink1,#toggleLink2").click(function() {
+                var sectionTo = $(this).attr('href');
                 $('html, body').animate({
-                    scrollTop: $("#aboutUs").offset().top
+                    scrollTop: $(sectionTo).offset().top
                 }, 2000);
             });
         </script>
