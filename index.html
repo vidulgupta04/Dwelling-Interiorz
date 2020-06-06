@@ -1,0 +1,91 @@
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Dwelling Interiorz</title>
+        <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <style>
+            .navigation-link{
+                color: gray;
+            }
+            .navigation-link:hover{
+                color: #ffe007;
+            }
+        </style>
+        <script>
+            function toggleMenu(){
+                var toggleMenu1 = document.getElementById("toggleMenu1");
+                if(toggleMenu1.classList.contains('d-none')){
+                    toggleMenu1.classList.remove('d-none')
+                }else{
+                    toggleMenu1.classList.add('d-none')
+                }
+                var toggleMenu2 = document.getElementById("toggleMenu2");
+                if(toggleMenu2.classList.contains('d-none')){
+                    toggleMenu2.classList.remove('d-none')
+                }else{
+                    toggleMenu2.classList.add('d-none')
+                }
+            }
+
+        </script>
+    </head>
+    <body style="background:#d6d6d6;">
+        <nav class="navbar navbar-expand-md bg-light fixed-top" style="justify-content: space-between;">
+            <ul class="navbar-nav ">
+              <li class="nav-item">
+                <a class="navbar-brand" href="#" style="color: #ffe007;">Dwelling Interiorz</a>
+              </li>
+              <li id="toggleMenu1" class="nav-item d-none d-md-flex">
+                <a class="nav-link navigation-link" href="#">About Us</a>
+              </li>
+              <li id="toggleMenu2" class="nav-item d-none d-md-flex">
+                <a class="nav-link navigation-link" href="#">Works</a>
+              </li>
+            </ul>
+            <ul class="navbar-nav ">
+                <li class="nav-item active d-none d-sm-flex" style="display: inline-flex;border: #ffe007 1px solid;">
+                    <i class="fa fa-phone" style="margin-top: 8px;margin-left: 10px;font-size: 26px;" aria-hidden="true"></i>
+                    <a class="nav-link navigation-link" href="#">Contact Us</a>
+                </li>
+                <li class="nav-item active d-xs-flex d-sm-none" style="display: inline-flex;margin: auto;">
+                    <a style="padding: 10%;color: gray;" href="#" onclick="toggleMenu()"><i class="fa fa-bars" style="font-size: 26px;" aria-hidden="true"></i></a>
+                    <a class="navigation-link" style="padding: 10%;" href="tel:+91987654321"><i class="fa fa-phone" style="font-size: 26px;" aria-hidden="true"></i></a>
+                    <a class="navigation-link" style="padding: 10%;" href="tel:+91987654321"><i class="fa fa-envelope" style="font-size: 22px;" aria-hidden="true"></i></a>
+                </li>
+            </ul>
+          </nav>
+          
+      <!--  <nav class="navbar navbar-expand-sm|xl|lg|md" style="background-color:white;position: fixed;top: 0px;left: 0px;width: 100%;z-index: 9;">
+            <ul class="navbar-nav">
+                <li class="nav-item active"></li>
+                <a class="navbar-brand" href="index.html" style="color: #ffe007;">Dwelling Interiorz</a>    
+                </li> 
+                <li class="nav-item">
+                    <a class="nav-link" href="#"  style="color: #ffe007;">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#"  style="color: #ffe007;">Works</a>
+                </li>       
+            </ul>
+                  <ul class="navbar-nav">
+                    <li class="nav-item active" style="display: inline-flex;">
+                        <i class="fa fa-phone" style="margin-top: 12px;margin-right: 5px;" aria-hidden="true"></i>
+                        <a class="nav-link" href="tel:+91987654321">+91987654321</a>
+                    </li>
+                </ul>
+        </nav>-->
+        
+          <footer style="position: fixed;
+          left: 0;
+          bottom: 0;
+          width: 100%;
+          background-color: #ffe007;
+          color: white;
+          text-align: center;">
+              <div class="container">Designed by Vidul Gupta</div>
+          </footer>
+    </body>
+</html>
