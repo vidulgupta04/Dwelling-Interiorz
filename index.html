@@ -46,11 +46,36 @@
             .about-us-div:hover{
                 
             }
+            .black-frame{
+                height: 100%;
+                position: fixed;
+                top: 0px;
+                left: 0px;
+                z-index: 9999;
+                background: #0000009c;
+                display: none;
+            }
+            .black-frame-container{
+                position: fixed;
+                top: 10%;
+                left: 10%;
+                height: 500px;
+                background: white;
+                width: 80%;
+                border-radius:10px;
+                box-shadow: 0px 0px 7px 3px #ffe007a6;
+            }
             @media (min-width: 768px) and (max-width: 1024px) {
                 p {
                     font-size: 17px !important;
             }
-}
+            @media (min-width: 310px) and (max-width: 430px){
+                .self-padding{
+                    border-bottom:1px gray;
+                    text-align: center;
+                }
+            }
+        }
         </style>
     </head>
     <body style="background:#d6d6d6;">
@@ -69,15 +94,15 @@
             <ul class="navbar-nav ">
                 <li class="nav-item active d-none d-sm-flex" style="display: inline-flex;width:180px">
                     <a style="margin: 5%;color: gray;" href="#" onclick="toggleMenu(true)"><i class="fa fa-bars" style="font-size: 26px;" aria-hidden="true"></i></a>
-                    <div style="display: inline-flex;border: #ffe007 1px solid;">
-                    <i class="fa fa-envelope" style="margin-top: 8px;margin-left: 5px;margin-right:5px;font-size: 26px;" aria-hidden="true"></i>
-                    <a class="nav-link navigation-link" href="#" style="margin-right: 5px;">Contact Us</a>
+                    <div style="display: inline-flex;border: #ffe007 1px solid;" onclick="showBlackFrame()">
+                    <i class="fa fa-envelope" style="margin-top: 8px;margin-left: 5px;margin-right:5px;font-size: 26px;color: gray;" aria-hidden="true"></i>
+                    <a class="nav-link navigation-link" style="margin-right: 5px;color: gray;">Contact Us</a>
                     </div>
                 </li>
                 <li class="nav-item active d-xs-flex d-sm-none" style="display: inline-flex;width: 115px;">
                     <a style="margin: 10%;color: gray;" onclick="toggleMenu(false)"><i class="fa fa-bars" style="font-size: 26px;" aria-hidden="true"></i></a>
-                    <a class="navigation-link" style="margin: 10%;" href="tel:+91987654321"><i class="fa fa-phone" style="font-size: 26px;" aria-hidden="true"></i></a>
-                    <a class="navigation-link" style="margin: 10%;" href="tel:+91987654321"><i class="fa fa-envelope" style="font-size: 22px;" aria-hidden="true"></i></a>
+                    <a class="navigation-link" style="margin: 10%;color: gray;" href="tel:+91987654321"><i class="fa fa-phone" style="font-size: 26px;" aria-hidden="true"></i></a>
+                    <a class="navigation-link" style="margin: 10%;color: gray;" onclick="showBlackFrame()"><i class="fa fa-envelope" style="font-size: 22px;" aria-hidden="true"></i></a>
                 </li>
             </ul>
           </nav>
@@ -88,7 +113,7 @@
                 <h2 style="color: aliceblue;">We design keeping you in mind...
 
                 </h2>
-                <div class="btn-custom"><i class="fa fa-handshake-o" aria-hidden="true"></i>&nbsp;&nbsp;&nbsp;Get in touch</div>
+                <div class="btn-custom" onclick="showBlackFrame()"><i class="fa fa-handshake-o" aria-hidden="true"></i>&nbsp;&nbsp;&nbsp;Get in touch</div>
             </div>
             </div>
             </div>
@@ -99,7 +124,7 @@
                     <h4 style="color: gray;">We design keeping you in mind...
     
                     </h4>
-                    <div class="btn-custom"><i class="fa fa-handshake-o" aria-hidden="true"></i>&nbsp;&nbsp;&nbsp;Get in touch</div>
+                    <div class="btn-custom" onclick="showBlackFrame()"><i class="fa fa-handshake-o" aria-hidden="true"></i>&nbsp;&nbsp;&nbsp;Get in touch</div>
                 </div>
             </div>
             </div>
@@ -159,7 +184,29 @@
                       </nav>
                     </div>
             </div>
-
+            <div id="blackFrame" class="container-fluid black-frame">
+                <div class="container black-frame-container">
+                    <div style="width: 100%;text-align: right;height: 50px;">
+                        <i class="fa fa-times" style="font-size: 40px;" aria-hidden="true" onclick="closeBlackFrame()"></i>
+                    </div>
+                    <div class="row" style="width: 100%;height: 80%;margin-left: 0px;">
+                        <div class="col-xl-6 col-lg-6 col-md-6 self-padding" style="border-right: 1px solid;text-align: right;padding-top: 10%;">
+                            <h1 style="color: #ffe007;">Dwelling Interiorz</h1>
+                            <div style="display: inline-flex; font-size: 40px;color:gray;width:100%;justify-content: flex-end;">
+                                <i class="fa fa-facebook" aria-hidden="true" style="margin-right: 5%;"></i>
+                                <i class="fa fa-instagram" aria-hidden="true"style="margin-right: 5%;"></i>
+                                <i class="fa fa-twitter" aria-hidden="true"style="margin-right: 5%;"></i>
+                                <i class="fa fa-pinterest-p" aria-hidden="true"style="margin-right: 5%;"></i>
+                                <i class="fa fa-youtube-play" aria-hidden="true"></i>
+                            </div>
+                            <h3>Contacts:</h3>
+                            <h5>Mobile: +9198765431</h5>
+                            <h5>Email: abcd@gmail.com</h5>
+                        </div>
+                        <div class="col-xl-6 col-lg-6 col-md-6"></div>
+                    </div>
+                </div>
+            </div>
           <footer style="position: relative;
           left: 0;
           bottom: 0;
@@ -183,6 +230,12 @@
                 }else{
                     toggleMenu2.classList.add('d-none')
                 }
+            }
+            function closeBlackFrame(){
+                document.getElementById("blackFrame").style.display="none";
+            }
+            function showBlackFrame(){
+                document.getElementById("blackFrame").style.display="block";
             }
             $("#toggleLink1,#toggleLink2,#toggleLink3,#headLink").click(function() {
                 var sectionTo = $(this).attr('href');
