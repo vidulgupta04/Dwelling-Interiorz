@@ -8,6 +8,14 @@
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
         <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
         <style>
+            html {
+	-webkit-font-smoothing: antialiased!important;
+	-moz-osx-font-smoothing: grayscale!important;
+	-ms-font-smoothing: antialiased!important;
+}
+body {
+  font-family: "Trebuchet MS", Helvetica, sans-serif;
+}
             .navigation-link{
                 color: gray;
             }
@@ -55,7 +63,7 @@
                 position: fixed;
                 top: 0px;
                 left: 0px;
-                z-index: 9999;
+               
                 background: #0000009c;
                 display: none;
             }
@@ -82,7 +90,7 @@
         }
 .progressbar {
 counter-reset: step;
-padding: 2em;
+padding: 2em 0;
 height: 11em;
 margin-bottom: 0px;
 }
@@ -96,12 +104,9 @@ font-weight: 600;
 color: gray;
 }
 .progressbar li:before {
-/* CSS for creating steper block before the li item*/
-content:counter(step);
-counter-increment: step;
-height:35px;
-width:35px;
-line-height: 30px;
+height:50px;
+width:50px;
+line-height: 45px;
 border: 2px solid gray;
 display:block;
 text-align: center;
@@ -116,9 +121,9 @@ position: absolute;
 width:100%;
 height:2px;
 background-color: gray;
-top: 15px;
+top: 25px;
 left: -50%;
-z-index: 0;
+z-index: -1;
 }
 .progressbar li:first-child:after {
 content:none;
@@ -132,22 +137,59 @@ border-color:#ffe007;
 .progressbar li:hover + li:after{
 background-color:#ffe007;
 }
+.progressbar li.call:before{
+    font-family: 'FontAwesome';
+    content: '\f2a0';
+    transform:rotate(-30deg);
+    font-size: x-large;
+}
+.progressbar li.deal:before{
+    font-family: 'FontAwesome';
+    content: '\f15c';
+    font-size: x-large;
+}
+.progressbar li.cart:before{
+    font-family: 'FontAwesome';
+    content: '\f217';
+    font-size: x-large;
+}
+.progressbar li.warning:before{
+    font-family: 'FontAwesome';
+    content: '\f071';
+    font-size: x-large;
+}
+.progressbar li.login:before{
+    font-family: 'FontAwesome';
+    content: '\f090';
+    font-size: x-large;
+}
         </style>
     </head>
     <body style="background:#d6d6d6;">
-        <nav class="navbar navbar-expand-md bg-light sticky-top" style="justify-content: space-between;z-index: 9999;background-color: white !important;">
+        <nav id="mainNav" class="navbar navbar-expand-md bg-light sticky-top" style="justify-content: space-between;background-color: white !important;">
             <ul class="navbar-nav ">
               <li class="nav-item">
                 <a class="navbar-brand" href="#" style="padding:0px;margin: 0px;">
                     <img src="images/logo.png" alt="Logo" style="width:70px;">
                   </a>
                 <a class="navbar-brand" id="headLink" href="#banner" style="color: #ffe007;">Dwelling</a>
+                <br>
+                <span style="color: #ffe007;">Reimaging your space</span>
               </li>
               <li id="toggleMenu1" class="nav-item d-none d-md-flex">
-                <a id="toggleLink1" class="nav-link navigation-link" href="#aboutUs" onclick="toggleMenu(true)">About Us</a>
+                <a id="toggleLink1" class="nav-link navigation-link" href="#aboutUs" onclick="toggleMenu(true)">Offerings</a>
               </li>
-              <li id="toggleMenu2" class="nav-item d-none d-md-flex">
-                <a id="toggleLink2" class="nav-link navigation-link" href="#works" onclick="toggleMenu(true)">Works</a>
+              <li id="toggleMenu2" class="nav-item dropdown d-none d-md-flex">
+                <a class="nav-link dropdown-toggle navigation-link" onclick="toggleDown()">
+                  Cities
+                </a>
+                <div id="dropdownMenu" class="dropdown-menu" style="top:70%;position: absolute;">
+                  <a class="dropdown-item navigation-link" href="#">Delhi</a>
+                  <a class="dropdown-item navigation-link" href="#">Gurugram</a>
+                  <a class="dropdown-item navigation-link" href="#">Noida</a>
+                  <a class="dropdown-item navigation-link" href="#">Ghaziabad</a>
+                  <a class="dropdown-item navigation-link" href="#">Kanpur</a>
+                </div>
               </li>
             </ul>
             <ul class="navbar-nav ">
@@ -169,9 +211,9 @@ background-color:#ffe007;
           <div id="banner" class="container-fluid d-none d-md-block" style="background-image: url('images/head.jpg');height: 600px;background-size:cover;padding: 0px;">
             <div style="background:#6c757d61;height: 600px;">
             <div style="position: relative;top:35%;text-align: center;">
-                <h2 style="color: aliceblue;">We design keeping you in mind...
+                <h3 style="color: aliceblue;">Start your home interior journey only from the comfort of your home...
 
-                </h2>
+                </h3>
                 <div class="btn-custom" onclick="showBlackFrame()"><i class="fa fa-handshake-o" aria-hidden="true"></i>&nbsp;&nbsp;&nbsp;Get in touch</div>
             </div>
             </div>
@@ -180,7 +222,7 @@ background-color:#ffe007;
             <div style="background-image: url('images/head-small.jpg');height: 400px;background-size: 100% 100%;padding: 0px;"></div>
             <div style="background:#feffd1;height: 400px;">
                 <div style="position: relative;top:40%;text-align: center;">
-                    <h4 style="color: gray;">We design keeping you in mind...
+                    <h4 style="color: gray;">Start your home interior journey only from the comfort of your home...
     
                     </h4>
                     <div class="btn-custom" onclick="showBlackFrame()"><i class="fa fa-handshake-o" aria-hidden="true"></i>&nbsp;&nbsp;&nbsp;Get in touch</div>
@@ -188,7 +230,7 @@ background-color:#ffe007;
             </div>
             </div>
             <div id="aboutUs" class="container-fluid" style="background:white;padding: 0px;">
-                <nav class="navbar navbar-expand-md bg-light sticky-top" style="justify-content: space-between;top:60px;height: 50px;">
+                <nav class="navbar navbar-expand-md bg-light sticky-top" style="justify-content: space-between;top:89px;height: 50px;">
                     <ul class="navbar-nav ">
                       <li class="nav-item">
                         <a id="toggleLink3" class="navbar-brand" href="#aboutUs" style="color: #ffe007;font-size: 16px;">How it works ?</a>
@@ -196,11 +238,11 @@ background-color:#ffe007;
                       </ul>
                       </nav>
                             <ul class="progressBar">
-                              <li><i class="fa fa-volume-control-phone" aria-hidden="true" style="font-size: 25px;"></i><br>Speak to the Designer</li>
-                              <li><i class="fa fa-pencil-square-o" aria-hidden="true" style="font-size: 25px;"></i><br>Seal the Deal</li>
-                              <li><i class="fa fa-cart-plus" aria-hidden="true" style="font-size: 25px;"></i><br> Place the Order</li>
-                              <li><i class="fa fa-exclamation-triangle" aria-hidden="true" style="font-size: 25px;"></i><br> Installation Begins</li>
-                              <li><i class="fa fa-sign-in" aria-hidden="true" style="font-size: 25px;"></i><br> Move in</li>
+                              <li class="call">Speak to the Designer</li>
+                              <li class="deal">Seal the Deal</li>
+                              <li class="cart"> Place the Order</li>
+                              <li class="warning">Installation Begins</li>
+                              <li class="login">Move in</li>
                             </ul>
             </div>
             <div id="works">
@@ -243,7 +285,7 @@ background-color:#ffe007;
           background-color: #ffe007;
           color: white;
           text-align: center;">
-              <div class="container">Designed by Vidul Gupta</div>
+              <div class="container">Designed by <a href="https://www.vidulgupta.com">VG Studio</a></div>
           </footer>
           <script>
             function toggleMenu(control){
@@ -260,6 +302,15 @@ background-color:#ffe007;
                     toggleMenu2.classList.add('d-none')
                 }
             }
+            function toggleDown(){
+                var dropdownMenu = document.getElementById("dropdownMenu");
+                if(dropdownMenu.style.display=="none" || dropdownMenu.style.display==""){
+                    dropdownMenu.style.display="block";
+                }
+                else{
+                    dropdownMenu.style.display="none";
+                }
+            }
             function closeBlackFrame(){
                 document.getElementById("blackFrame").style.display="none";
             }
@@ -272,6 +323,15 @@ background-color:#ffe007;
                     scrollTop: $(sectionTo).offset().top
                 }, 2000);
             });
+            $(window).scroll(function(){
+                document.getElementById("dropdownMenu").style.display="none";
+                var mainNav = document.getElementById("mainNav");
+                var secondDiv = document.getElementById("aboutUs");
+                if(mainNav.offsetTop + mainNav.offsetHeight > document.getElementById("aboutUs").offsetTop){
+                document.getElementById("toggleMenu1").classList.add('d-none');
+                document.getElementById("toggleMenu2").classList.add('d-none');
+                }
+            })
         </script>
     </body>
 </html>
