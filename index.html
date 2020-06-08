@@ -120,7 +120,7 @@ content:'';
 position: absolute;
 width:100%;
 height:2px;
-background-color: gray;
+background-color: black;
 top: 25px;
 left: -50%;
 z-index: -1;
@@ -128,14 +128,15 @@ z-index: -1;
 .progressbar li:first-child:after {
 content:none;
 }
-.progressbar li:hover {
+/* .progressbar li:hover {
 color:#ffe007;
 }
 .progressbar li:hover:before {
 border-color:#ffe007;
-}
-.progressbar li:hover + li:after{
-background-color:#ffe007;
+} */
+.step{}
+.step::before{
+    border-color: gold !important;
 }
 .progressbar li.call:before{
     font-family: 'FontAwesome';
@@ -229,7 +230,7 @@ background-color:#ffe007;
                 </div>
             </div>
             </div>
-            <div id="aboutUs" class="container-fluid" style="background:white;padding: 0px;">
+            <div id="aboutUs" class="container-fluid" style="background:#f8f9faa1;padding: 0px;">
                 <nav class="navbar navbar-expand-md bg-light sticky-top" style="justify-content: space-between;top:89px;height: 50px;">
                     <ul class="navbar-nav ">
                       <li class="nav-item">
@@ -317,6 +318,32 @@ background-color:#ffe007;
             function showBlackFrame(){
                 document.getElementById("blackFrame").style.display="block";
             }
+            var i = 0;
+            function stepByStep(){
+                debugger;
+                var steps = ["call","deal","cart","warning","login"];
+                var que = ".";
+                    if(i>5){
+                        i=0;
+                        $(que+steps[0]).css("color","gray");
+                        $(que+steps[0]).removeClass("step");
+                        $(que+steps[1]).css("color","gray");
+                        $(que+steps[1]).removeClass("step");
+                        $(que+steps[2]).css("color","gray");
+                        $(que+steps[2]).removeClass("step");
+                        $(que+steps[3]).css("color","gray");
+                        $(que+steps[3]).removeClass("step");
+                        $(que+steps[4]).css("color","gray");
+                        $(que+steps[4]).removeClass("step");
+                    }else{
+                        $(que+steps[i]).css("color","#ffe007");
+                        $(que+steps[i]).addClass("step");
+                        i++;
+                    }
+                setTimeout(function(){
+                    stepByStep()
+                },2000);
+            }
             $("#toggleLink1,#toggleLink2,#toggleLink3,#headLink").click(function() {
                 var sectionTo = $(this).attr('href');
                 $('html, body').animate({
@@ -328,10 +355,11 @@ background-color:#ffe007;
                 var mainNav = document.getElementById("mainNav");
                 var secondDiv = document.getElementById("aboutUs");
                 if(mainNav.offsetTop + mainNav.offsetHeight > document.getElementById("aboutUs").offsetTop){
-                document.getElementById("toggleMenu1").classList.add('d-none');
-                document.getElementById("toggleMenu2").classList.add('d-none');
+                    document.getElementById("toggleMenu1").classList.add('d-none');
+                    document.getElementById("toggleMenu2").classList.add('d-none');
                 }
             })
+            stepByStep();
         </script>
     </body>
 </html>
