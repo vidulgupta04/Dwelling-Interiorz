@@ -3,7 +3,7 @@
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>Dwelling</title>
+        <title>Dwellings</title>
         <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.3/css/intlTelInput.min.css" integrity="sha256-xpVuhxDPR39wFEQDha4W7kuMx+z9Av3dTS8MbH/RWEU=" crossorigin="anonymous" />
@@ -21,20 +21,20 @@ body {
   font-family: "Trebuchet MS", Helvetica, sans-serif;
 }
             .navigation-link{
-                color: gray;
+                color: grey;
             }
             .navigation-link:hover{
-                color: gold;
+                color: grey;
             }
             .btn-custom{
                 background-color: gold;
-                height: 30px;
+                height: 40px;
                 border-radius: 27px;
-                color: white;
+                color: black;
                 font-size: 16px;
                 font-weight: 500;
                 letter-spacing: 1px;
-                line-height: 30px;
+                line-height: 40px;
                 text-transform: uppercase;
                 text-align: center;
                 width: 200px;
@@ -142,6 +142,9 @@ color:gold;
 .progressbar li:hover:before {
 border-color:gold;
 } */
+.progressbar li span{
+  color: grey;
+}
 .step{}
 .step::before{
     border-color: gold !important;
@@ -263,19 +266,19 @@ visibility: visible;
     <body style="background:#d6d6d6;">
         <nav id="mainNav" class="navbar navbar-expand-md bg-light sticky-top" style="justify-content: space-between;background-color: white !important;z-index:8990;">
             <ul class="navbar-nav ">
-              <li class="nav-item">
+              <li class="nav-item" style="text-align: center;">
                 <a class="navbar-brand" href="#" style="padding:0px;margin: 0px;">
-                    <img src="images/logo.png" alt="Logo" style="width:70px;">
+                    <img src="images/logo2.png" alt="Logo" style="width:170px;">
                   </a>
-                <a class="navbar-brand" id="headLink" href="#banner" style="color: gold;">Dwelling</a>
+                <!-- <a class="navbar-brand" id="headLink" href="#banner" style="color: gold;padding: 0px;margin: 0px;font-size: 28px;">Dwellings</a> -->
                 <br>
-                <span style="color: gold;">Reimaging your space</span>
+                <span style="color: grey;font-size: 17px;text-align: right;">Reimaging your space</span>
               </li>
               <li id="toggleMenu1" class="nav-item d-none d-md-flex">
                 <a id="toggleLink1" class="nav-link navigation-link" href="#aboutUs" onclick="toggleMenu(true)">Offerings</a>
               </li>
               <li id="toggleMenu2" class="nav-item dropdown d-none d-md-flex">
-                <a class="nav-link dropdown-toggle navigation-link" onclick="toggleDown()">
+                <a class="nav-link dropdown-toggle navigation-link" onclick="toggleDown()" style="color: grey;">
                   Cities
                 </a>
                 <div id="dropdownMenu" class="dropdown-menu" style="top:70%;position: absolute;">
@@ -285,6 +288,12 @@ visibility: visible;
                   <a class="dropdown-item navigation-link" href="#">Ghaziabad</a>
                   <a class="dropdown-item navigation-link" href="#">Kanpur</a>
                 </div>
+              </li>
+              <li id="toggleMenu7" class="nav-item d-none d-md-flex">
+                <a id="toggleLink7" class="nav-link navigation-link" href="#" onclick="toggleMenu(true)">Dwellers</a>
+              </li>
+              <li id="toggleMenu8" class="nav-item d-none d-md-flex">
+                <a id="toggleLink8" class="nav-link navigation-link" href="#" onclick="toggleMenu(true)">More</a>
               </li>
             </ul>
             <ul class="navbar-nav ">
@@ -325,26 +334,26 @@ visibility: visible;
             </div>
             </div>-->
             <div id="aboutUs" class="container-fluid" style="background:#f8f9faa1;padding: 0px;">
-                <nav class="navbar navbar-expand-md bg-light sticky-top" style="justify-content: space-between;top:89px;height: 50px;">
+                <nav class="navbar navbar-expand-md bg-light sticky-top" style="justify-content: space-between;top:80px;height: 50px;">
                     <ul class="navbar-nav ">
                       <li class="nav-item">
-                        <a id="toggleLink3" class="navbar-brand" href="#aboutUs" style="color: gold;font-size: 18px;">How Dwelling works ?</a>
+                        <a id="toggleLink3" class="navbar-brand" href="#aboutUs" style="color: grey;font-size: 18px;">How we works ?</a>
                       </li>
                       </ul>
                       </nav>
                             <ul class="progressBar">
-                              <li class="call">Speak to the Designer</li>
-                              <li class="deal">Seal the Deal</li>
-                              <li class="cart"> Place the Order</li>
-                              <li class="warning">Begin Installation</li>
-                              <li class="login">Move in</li>
+                              <li class="call"><span>Speak to the Designer</span></li>
+                              <li class="deal"><span>Seal the Deal</span></li>
+                              <li class="cart"> <span>Place the Order</span></li>
+                              <li class="warning"><span>Begin Installation</span></li>
+                              <li class="login"><span>Move in</span></li>
                             </ul>
             </div>
             <div id="works">
-                <nav class="navbar navbar-expand-md bg-light sticky-top" style="justify-content: space-between;top:89px;height: 50px;">
+                <nav class="navbar navbar-expand-md bg-light sticky-top" style="justify-content: space-between;top:80px;height: 50px;">
                     <ul class="navbar-nav ">
                       <li class="nav-item">
-                        <a class="navbar-brand" href="#" style="color: gold;font-size: 18px;">Why Dwelling ?</a>
+                        <a class="navbar-brand" href="#" style="color: grey;font-size: 18px;">Why Dwellings ?</a>
                       </li>
                       </ul>
                       </nav>
@@ -459,13 +468,16 @@ visibility: visible;
           text-align: left;padding:0px;z-index: 9998;">
           <div class="row" style="margin: 0px;">
             <div class="col-xl-4 col-lg-4 col-md-4" style="padding:20px">
-              <a class="navbar-brand" href="#" style="padding:0px;margin: 0px;">
+              <!-- <a class="navbar-brand" href="#" style="padding:0px;margin: 0px;">
                 <img src="images/logo.png" alt="Logo" style="width:70px;">
               </a>
-              <a class="navbar-brand" id="headLink" href="#banner" style="color: gray;">Dwelling</a>
-              <br>
+              <a class="navbar-brand" id="headLink" href="#banner" style="color: gray;">Dwellings</a>
+              <br> --> <a class="navbar-brand" href="#" style="padding:0px;margin: 0px;">
+                    <img src="images/logo2.png" alt="Logo" style="width:170px;">
+                  </a>
+                <!-- <a class="navbar-brand" id="headLink" href="#banner" style="color: gold;padding: 0px;margin: 0px;font-size: 28px;">Dwellings</a> -->
               <div style="display: inline-flex;width: 100%;">
-                <div style="float: left;width: 60%;color: gray;"><span>Reimaging your space</span></div>
+                <div style="float: left;width: 60%;color: gray;"><span style="color: grey;font-size: 17px;text-align: right;">Reimaging your space</span></div>
                 <div style="float: right;width: 40%;text-align:right;"><i class="fa fa-facebook-square" aria-hidden="true" style="color: gray;font-size: 26px;cursor: pointer;"></i>&nbsp;&nbsp;&nbsp;&nbsp;<i class="fa fa-instagram" style="color: gray;font-size: 26px;cursor: pointer;" aria-hidden="true"></i>&nbsp;&nbsp;&nbsp;&nbsp;<a onclick="showBlackFrame()"><i class="fa fa-envelope" style="color: gray;font-size: 26px;cursor: pointer;" aria-hidden="true"></i></a></div>
             </div>
             </div>
@@ -473,8 +485,8 @@ visibility: visible;
             <div class="col-xl-4 col-lg-4 col-md-4" style="padding:20px">
               <h6 style="color: gray;margin-bottom: 0px;">Company</h6>
               <a id="toggleLink4" class="nav-link navigation-link"  style ="font-size: 12px;padding:0.5rem 0rem" href="#" onclick="toggleMenu(true)">Offerings</a>
-              <a id="toggleLink5" class="nav-link navigation-link" style ="font-size: 12px;padding:0.5rem 0rem" href="#aboutUs" onclick="toggleMenu(true)">How Dwelling works ?</a>
-              <a id="toggleLink6" class="nav-link navigation-link" style ="font-size: 12px;padding:0.5rem 0rem" href="#works" onclick="toggleMenu(true)">Why Dwelling ?</a>
+              <a id="toggleLink5" class="nav-link navigation-link" style ="font-size: 12px;padding:0.5rem 0rem" href="#aboutUs" onclick="toggleMenu(true)">How we works ?</a>
+              <a id="toggleLink6" class="nav-link navigation-link" style ="font-size: 12px;padding:0.5rem 0rem" href="#works" onclick="toggleMenu(true)">Why Dwellings ?</a>
               <a class="nav-link dropdown-toggle navigation-link" style ="font-size: 12px;color: gray;padding:0.5rem 0rem" onclick="toggleDownFoot()">
                 Cities
               </a>
@@ -514,6 +526,18 @@ visibility: visible;
                     toggleMenu2.classList.remove('d-none')
                 }else{
                     toggleMenu2.classList.add('d-none')
+                }
+                var toggleMenu7 = document.getElementById("toggleMenu7");
+                if(toggleMenu7.classList.contains('d-none')){
+                  toggleMenu7.classList.remove('d-none')
+                }else{
+                  toggleMenu7.classList.add('d-none')
+                }
+                var toggleMenu8 = document.getElementById("toggleMenu8");
+                if(toggleMenu8.classList.contains('d-none')){
+                    toggleMenu8.classList.remove('d-none')
+                }else{
+                    toggleMenu8.classList.add('d-none')
                 }
             }
             function toggleDown(){
@@ -584,6 +608,8 @@ visibility: visible;
                 if(mainNav.offsetTop + mainNav.offsetHeight > document.getElementById("aboutUs").offsetTop){
                     document.getElementById("toggleMenu1").classList.add('d-none');
                     document.getElementById("toggleMenu2").classList.add('d-none');
+                    document.getElementById("toggleMenu7").classList.add('d-none');
+                    document.getElementById("toggleMenu8").classList.add('d-none');
                 }
             })
             stepByStep();
