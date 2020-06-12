@@ -121,6 +121,7 @@ text-align: center;
 margin: 0 auto 10px auto;
 border-radius: 50%;
 background-color: white;
+box-shadow: 0px 0px 10px 2px gray;
 }
 .progressbar li:after {
 /* CSS for creating horizontal line*/
@@ -197,14 +198,16 @@ border-color:gold;
   background-color: white;
   border: 3px solid gray;
   border-radius: 100%;
-  width: 40px;    /* +6 for border */
-  height: 40px;
+  width: 50px;    /* +6 for border */
+  height: 50px;
   display: inline-block;
+  text-align: center;
+  box-shadow: 0px 0px 10px 2px gray;
 }
 
 .step-v .line {
-    top: 40px;
-  left: 19px;
+    top: 50px;
+  left: 24px;
 /*   height: 120px; */
   height: 100%;
     
@@ -253,6 +256,7 @@ visibility: visible;
 }
 .content h5{
     color: gray;
+    font-size: 18px;
 }
 .iti--container{
   z-index: 9999;
@@ -281,7 +285,7 @@ visibility: visible;
                 <a class="nav-link dropdown-toggle navigation-link" onclick="toggleDown()" style="color: grey;">
                   Cities
                 </a>
-                <div id="dropdownMenu" class="dropdown-menu" style="top:70%;position: absolute;">
+                <div id="dropdownMenu" class="dropdown-menu" style="top:70%;position: absolute;font-size: 14px;">
                   <a class="dropdown-item navigation-link" href="#">Delhi</a>
                   <a class="dropdown-item navigation-link" href="#">Gurugram</a>
                   <a class="dropdown-item navigation-link" href="#">Noida</a>
@@ -357,11 +361,12 @@ visibility: visible;
                       </li>
                       </ul>
                       </nav>
-                    <div class="container-fluid" style="background:#feffd1;">
+                    <div class="container-fluid row" style="background:#feffd1;">
+                      <div class="col-xl-6 col-lg-6 col-md-6">
                       <div class="step-v active">
                         <div class="v-stepper">
-                          <div class="circle"><i class="fa fa-inr" style="margin-left: 12px;font-size: 25px;color: gray;line-height: 35px;" aria-hidden="true"></i></div>
-                          <div class="line"></div>
+                          <div class="circle"><i class="fa fa-inr" style="font-size: 35px;color: gray;line-height: 45px;" aria-hidden="true"></i></div>
+                          <!-- <div class="line"></div> -->
                         </div>
                   
                         <div class="content">
@@ -370,8 +375,8 @@ visibility: visible;
                     </div>
                     <div class="step-v active">
                         <div class="v-stepper">
-                          <div class="circle"><i class="fa fa-home" style="margin-left: 6px;font-size: 25px;color: gray;line-height: 35px;" aria-hidden="true"></i></div>
-                          <div class="line"></div>
+                          <div class="circle"><i class="fa fa-home" style="font-size: 35px;color: gray;line-height: 45px;" aria-hidden="true"></i></div>
+                          <!-- <div class="line"></div> -->
                         </div>
                   
                         <div class="content">
@@ -380,8 +385,8 @@ visibility: visible;
                     </div>
                     <div class="step-v active">
                         <div class="v-stepper">
-                          <div class="circle"><i class="fa fa-clock-o" style="margin-left: 6px;font-size: 25px;color: gray;line-height: 35px;" aria-hidden="true"></i></div>
-                          <div class="line"></div>
+                          <div class="circle"><i class="fa fa-clock-o" style="font-size: 35px;color: gray;line-height: 45px;" aria-hidden="true"></i></div>
+                          <!-- <div class="line"></div> -->
                         </div>
                   
                         <div class="content">
@@ -390,18 +395,20 @@ visibility: visible;
                     </div>
                     <div class="step-v active">
                         <div class="v-stepper">
-                          <div class="circle"><i class="fa fa-star" style="margin-left: 6px;font-size: 25px;color: gray;line-height: 35px;" aria-hidden="true"></i></div>
-                          <div class="line"></div>
+                          <div class="circle"><i class="fa fa-star" style="font-size: 35px;color: gray;line-height: 45px;" aria-hidden="true"></i></div>
+                          <!-- <div class="line"></div> -->
                         </div>
                   
                         <div class="content">
                           <h3>Quality</h3><h5>100+ Quality checks</h5><h5>Dedicated Project Manager</h5>
                         </div>
                     </div>
+                  </div>
+                  <div class="col-xl-6 col-lg-6 col-md-6">
                     <div class="step-v active">
                         <div class="v-stepper">
-                          <div class="circle"><i class="fa fa-life-ring" style="margin-left: 5px;font-size: 25px;color: gray;line-height: 35px;" aria-hidden="true"></i></div>
-                          <div class="line"></div>
+                          <div class="circle"><i class="fa fa-life-ring" style="font-size: 35px;color: gray;line-height: 45px;" aria-hidden="true"></i></div>
+                          <!-- <div class="line"></div> -->
                         </div>
                   
                         <div class="content">
@@ -410,8 +417,8 @@ visibility: visible;
                     </div>
                     <div class="step-v active">
                         <div class="v-stepper">
-                          <div class="circle"><i class="fa fa-wrench" style="margin-left: 6px;font-size: 25px;color: gray;line-height: 35px;" aria-hidden="true"></i></div>
-                          <div class="line"></div>
+                          <div class="circle"><i class="fa fa-wrench" style="font-size: 35px;color: gray;line-height: 45px;" aria-hidden="true"></i></div>
+                          <!-- <div class="line"></div> -->
                         </div>
                   
                         <div class="content">
@@ -420,12 +427,13 @@ visibility: visible;
                     </div>
                     <div class="step-v active">
                         <div class="v-stepper">
-                          <div class="circle"><i class="fa fa-globe" style="margin-left: 7px;font-size: 25px;color: gray;line-height: 35px;" aria-hidden="true"></i></div>
+                          <div class="circle"><i class="fa fa-globe" style="font-size: 35px;color: gray;line-height: 45px;" aria-hidden="true"></i></div>
                         </div>
                   
                         <div class="content">
                           <h3>Hassel Free Experince</h3><h5>Free Online Consultation</h5><h5>5% Booking Charges</h5>
                         </div>
+                    </div>
                     </div>
                   </div>
                 </div>                  
@@ -483,16 +491,16 @@ visibility: visible;
             </div>
             <div class="col-sm-12 d-xs-flex d-sm-none" style="border-bottom: 1px solid gray;height: 2px;"></div>
             <div class="col-xl-4 col-lg-4 col-md-4" style="padding:20px">
-              <h6 style="color: gray;margin-bottom: 0px;">Company</h6>
-              <a id="toggleLink4" class="nav-link navigation-link"  style ="font-size: 12px;padding:0.5rem 0rem" href="#" onclick="toggleMenu(true)">Offerings</a>
-              <a id="toggleLink5" class="nav-link navigation-link" style ="font-size: 12px;padding:0.5rem 0rem" href="#aboutUs" onclick="toggleMenu(true)">How we works ?</a>
-              <a id="toggleLink6" class="nav-link navigation-link" style ="font-size: 12px;padding:0.5rem 0rem" href="#works" onclick="toggleMenu(true)">Why Dwellings ?</a>
-              <a id="toggleLink9" class="nav-link navigation-link" style ="font-size: 12px;padding:0.5rem 0rem" href="#works" onclick="toggleMenu(true)">Dwellers</a>
-              <a id="toggleLink10" class="nav-link navigation-link" style ="font-size: 12px;padding:0.5rem 0rem" href="#works" onclick="toggleMenu(true)">More</a>
-              <a class="nav-link dropdown-toggle navigation-link" style ="font-size: 12px;color: gray;padding:0.5rem 0rem" onclick="toggleDownFoot()">
+              <h6 style="color: gray;margin-bottom: 0px;font-size: 18px;">Company</h6>
+              <a id="toggleLink4" class="nav-link navigation-link"  style ="font-size: 16px;padding:0.5rem 0rem" href="#" onclick="toggleMenu(true)">Offerings</a>
+              <a id="toggleLink5" class="nav-link navigation-link" style ="font-size: 16px;padding:0.5rem 0rem" href="#aboutUs" onclick="toggleMenu(true)">How we works ?</a>
+              <a id="toggleLink6" class="nav-link navigation-link" style ="font-size: 16px;padding:0.5rem 0rem" href="#works" onclick="toggleMenu(true)">Why Dwellings ?</a>
+              <a id="toggleLink9" class="nav-link navigation-link" style ="font-size: 16px;padding:0.5rem 0rem" href="#works" onclick="toggleMenu(true)">Dwellers</a>
+              <a id="toggleLink10" class="nav-link navigation-link" style ="font-size: 16px;padding:0.5rem 0rem" href="#works" onclick="toggleMenu(true)">More</a>
+              <a class="nav-link dropdown-toggle navigation-link" style ="font-size: 16px;color: gray;padding:0.5rem 0rem" onclick="toggleDownFoot()">
                 Cities
               </a>
-              <div id="dropdownMenu1" class="dropdown-menu" style="top:15%;position: absolute;right:0;font-size:9px;width: 30%;min-width: 5em;">
+              <div id="dropdownMenu1" class="dropdown-menu" style="top:15%;position: absolute;right:0;font-size:14px;width: 30%;min-width: 5em;">
                 <a class="dropdown-item navigation-link" href="#">Delhi</a>
                 <a class="dropdown-item navigation-link" href="#">Gurugram</a>
                 <a class="dropdown-item navigation-link" href="#">Noida</a>
@@ -502,12 +510,12 @@ visibility: visible;
             </div>
             <div class="col-sm-12 d-xs-flex d-sm-none" style="border-bottom: 1px solid gray;height: 2px;"></div>
             <div class="col-xl-4 col-lg-4 col-md-4" style="padding:20px">
-              <h6 style="color: gray;margin-bottom: 0px;">Get in Touch</h6>
-              <div style="font-size: 14px;color: gray;padding:10px 0px">
+              <h6 style="color: gray;margin-bottom: 0px;font-size: 18px;">Get in Touch</h6>
+              <div style="font-size: 16px;color: gray;padding:10px 0px">
                 <span>Call us</span><br>
                 <a class="navigation-link" href="tel:+917571838822">+917571838822</a>
               </div>
-              <div style="font-size: 14px;color: gray;padding:10px 0px">
+              <div style="font-size: 16px;color: gray;padding:10px 0px">
                 <span>Email us</span><br>
                 <a class="navigation-link" href="mailto:dwellinginteriorz@gmail.com">dwellinginteriorz@gmail.com</a>
               </div>
