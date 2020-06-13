@@ -47,6 +47,16 @@
 .accordion-section .panel-default .panel-body {
     font-size: 1.2rem;
 }
+.panel-title{
+    color: gray;
+}
+.table th{
+    font-size: 24px;
+    border: 1px solid #dee2e6;
+}
+.table td {
+    border: 1px solid #dee2e6;
+}
         </style>
     </head>
     <body style="background:#d6d6d6;">
@@ -114,104 +124,303 @@
 
                   <section class="accordion-section clearfix mt-3" aria-label="Question Accordions">
                     <div class="container">
-                        <div class="panel-group" id="accordion" role="tablist" aria-multiselectable="true">
+                        <div class="panel-group">
                           <div class="panel panel-default">
-                            <div class="panel-heading p-3 mb-3" role="tab" id="heading0">
+                            <div class="panel-heading p-3 mb-3">
                               <h3 class="panel-title">
-                                <a class="collapsed" role="button" title="" data-toggle="collapse" data-parent="#accordion" href="#collapse0" aria-expanded="false" aria-controls="collapse0" onclick="showQues()">
-                                  What are the benefits of Solodev CMS?
+                                <a class="collapsed" onclick="showQues('collapse0')">
+                                    What do I need to keep in mind before starting my project?
                                 </a>
                               </h3>
                             </div>
-                            <div id="collapse0" class="panel-collapse collapse" role="tabpanel" aria-labelledby="heading0">
+                            <div id="collapse0" class="panel-collapse collapse">
                               <div class="panel-body px-3 mb-4">
-                                <p>With Solodev CMS, you and your visitors will benefit from a finely-tuned technology stack that drives the highest levels of site performance, speed and engagement - and contributes more to your bottom line. Our users fell in love with:</p>
-                                <ul>
-                                  <li>Light speed deployment on the most secure and stable cloud infrastructure available on the market.</li>
-                                  <li>Scalability – pay for what you need today and add-on options as you grow.</li>
-                                  <li>All of the bells and whistles of other enterprise CMS options but without the design limitations - this CMS simply lets you realize your creative visions.</li>
-                                  <li>Amazing support backed by a team of Solodev pros – here when you need them.</li>
-                                </ul>
+                                <p>For the first design consultation, we suggest you carry your floor plan, any inspiration, 
+                                    and be prepared to discuss the requirements, your lifestyle and personality in detail with your designer. Having a budget in mind is extremely helpful.</p>
                               </div>
                             </div>
                           </div>
-                          
                           <div class="panel panel-default">
-                            <div class="panel-heading p-3 mb-3" role="tab" id="heading1">
+                            <div class="panel-heading p-3 mb-3">
                               <h3 class="panel-title">
-                                <a class="collapsed" role="button" title="" data-toggle="collapse" data-parent="#accordion" href="#collapse1" aria-expanded="false" aria-controls="collapse1">
-                                  How easy is it to build a website with Solodev CMS?
+                                <a class="collapsed" onclick="showQues('collapse1')">
+                                    What is a design concept/proposal and what will be included in it?
                                 </a>
                               </h3>
                             </div>
-                            <div id="collapse1" class="panel-collapse collapse" role="tabpanel" aria-labelledby="heading1">
+                            <div id="collapse1" class="panel-collapse collapse">
                               <div class="panel-body px-3 mb-4">
-                                <p>Building a website is extremely easy. With a working knowledge of HTML and CSS you will be able to have a site up and running in no time.</p>
+                                <p>Our designer will put together references designs, color palettes and moodboards so that you
+                                    can glimpse what your home could look like. Along with the design concept, a tentative BoQ(Bill of Quantities) with furniture, products and home service costing will be shared.
+                                </p>
                               </div>
                             </div>
                           </div>
-                          
                           <div class="panel panel-default">
-                            <div class="panel-heading p-3 mb-3" role="tab" id="heading2">
+                            <div class="panel-heading p-3 mb-3">
                               <h3 class="panel-title">
-                                <a class="collapsed" role="button" title="" data-toggle="collapse" data-parent="#accordion" href="#collapse2" aria-expanded="true" aria-controls="collapse2">
-                                  What is the uptime for Solodev CMS?
+                                <a class="collapsed" onclick="showQues('collapse2')">
+                                    What is a BOQ?
                                 </a>
                               </h3>
                             </div>
-                            <div id="collapse2" class="panel-collapse collapse" role="tabpanel" aria-labelledby="heading2">
+                            <div id="collapse2" class="panel-collapse collapse">
                               <div class="panel-body px-3 mb-4">
-                                <p>Using Amazon AWS technology which is an industry leader for reliability you will be able to experience an uptime in the vicinity of 99.95%.</p>
+                                <p>A BOQ is a Bill of Quantities(BOQ), which is an itemised sheet of all products, furniture, services and their costs.</p>
+                                </p>
                               </div>
                             </div>
                           </div>
-                          
                           <div class="panel panel-default">
-                            <div class="panel-heading p-3 mb-3" role="tab" id="heading3">
+                            <div class="panel-heading p-3 mb-3">
                               <h3 class="panel-title">
-                                <a class="collapsed" role="button" title="" data-toggle="collapse" data-parent="#accordion" href="#collapse3" aria-expanded="true" aria-controls="collapse3">
-                                  Can Solodev CMS handle multiple websites for my company?
+                                <a class="collapsed" onclick="showQues('collapse3')">
+                                    How many design iterations can I request?
                                 </a>
                               </h3>
                             </div>
-                            <div id="collapse3" class="panel-collapse collapse" role="tabpanel" aria-labelledby="heading3">
+                            <div id="collapse3" class="panel-collapse collapse">
                               <div class="panel-body px-3 mb-4">
-                                <p>Yes, Solodev CMS is built to handle the needs of any size company. With our Multi-Site Management, you will be able to easily manage all of your websites.</p>
+                                <p>There's no limit to the no. of iterations you can request. However, we recommened keeping iterations to a minimum of three or four because
+                                    each revision will affect projected timelines.
+                                </p>
+                                </p>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="panel panel-default">
+                            <div class="panel-heading p-3 mb-3">
+                              <h3 class="panel-title">
+                                <a class="collapsed" onclick="showQues('collapse4')">
+                                    Who will manage my project?
+                                </a>
+                              </h3>
+                            </div>
+                            <div id="collapse4" class="panel-collapse collapse">
+                              <div class="panel-body px-3 mb-4">
+                                <p>
+                                    Your dedicated project manager will be the single point of contact and will manage your project from start to finish.
+                                </p>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="panel panel-default">
+                            <div class="panel-heading p-3 mb-3">
+                              <h3 class="panel-title">
+                                <a class="collapsed" onclick="showQues('collapse5')">
+                                    How do I receive update of my home project?
+                                </a>
+                              </h3>
+                            </div>
+                            <div id="collapse5" class="panel-collapse collapse">
+                              <div class="panel-body px-3 mb-4">
+                                <p>
+                                    When your site execution begins, your designer will share a detailed timeline and schedule and will regularly keep you
+                                    updated on the progress via emails,calls and site meetings.
+                                </p>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="panel panel-default">
+                            <div class="panel-heading p-3 mb-3">
+                              <h3 class="panel-title">
+                                <a class="collapsed" onclick="showQues('collapse6')">
+                                    Do I have to regularly visit the site?
+                                </a>
+                              </h3>
+                            </div>
+                            <div id="collapse6" class="panel-collapse collapse">
+                              <div class="panel-body px-3 mb-4">
+                                <p>
+                                    Not necessarily! Your design manager will visit the site at regular intervals to monitor work. Your designer will also
+                                    schedule site visit with you to discuss any concerns.
+                                </p>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="panel panel-default">
+                            <div class="panel-heading p-3 mb-3">
+                              <h3 class="panel-title">
+                                <a class="collapsed" onclick="showQues('collapse7')">
+                                    Who will be supervising the site work everyday?
+                                </a>
+                              </h3>
+                            </div>
+                            <div id="collapse7" class="panel-collapse collapse">
+                              <div class="panel-body px-3 mb-4">
+                                <p>
+                                    On day-to-day basis, our service partner or their workers will be present on-site to handle and supervise the execution work
+                                    of your home project.
+                                </p>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="panel panel-default">
+                            <div class="panel-heading p-3 mb-3">
+                              <h3 class="panel-title">
+                                <a class="collapsed" onclick="showQues('collapse8')">
+                                   Can I stay in my house if my house is getting renovated?
+                                </a>
+                              </h3>
+                            </div>
+                            <div id="collapse8" class="panel-collapse collapse">
+                              <div class="panel-body px-3 mb-4">
+                                <p>
+                                    We highly recommened speaking to your designer about the feasibility of staying in the home while it's being renovated.
+                                </p>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="panel panel-default">
+                            <div class="panel-heading p-3 mb-3">
+                              <h3 class="panel-title">
+                                <a class="collapsed" onclick="showQues('collapse9')">
+                                   My project is taking longer than expected. What do I do?
+                                </a>
+                              </h3>
+                            </div>
+                            <div id="collapse9" class="panel-collapse collapse">
+                              <div class="panel-body px-3 mb-4">
+                                <p>
+                                    Extended timelines can be due to a lot of factors such as design iterations. We suggest you speak to your designer to resolve the issue.
+                                </p>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="panel panel-default">
+                            <div class="panel-heading p-3 mb-3">
+                              <h3 class="panel-title">
+                                <a class="collapsed" onclick="showQues('collapse10')">
+                                   I have concerns about my ongoing project. Who do I get in touch with?
+                                </a>
+                              </h3>
+                            </div>
+                            <div id="collapse10" class="panel-collapse collapse">
+                              <div class="panel-body px-3 mb-4">
+                                <p>
+                                    You can raise a red flag regading your designer, your service partner and/or on any other project related complaints and escalate unresolved issues.
+                                </p>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="panel panel-default">
+                            <div class="panel-heading p-3 mb-3">
+                              <h3 class="panel-title">
+                                <a class="collapsed" onclick="showQues('collapse11')">
+                                   How much would the entire design service for my home project cost?
+                                </a>
+                              </h3>
+                            </div>
+                            <div id="collapse11" class="panel-collapse collapse">
+                              <div class="panel-body px-3 mb-4">
+                                <p>
+                                    After the initial Free design consultation, your designer will share a design proposal with an estimated cost.
+                                    Once you book us, this quotation will vary based  on actual design choices and material selection.
+                                </p>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="panel panel-default">
+                            <div class="panel-heading p-3 mb-3">
+                              <h3 class="panel-title">
+                                <a class="collapsed" onclick="showQues('collapse12')">
+                                   Do you charge for site visits?
+                                </a>
+                              </h3>
+                            </div>
+                            <div id="collapse12" class="panel-collapse collapse">
+                              <div class="panel-body px-3 mb-4">
+                                <p>
+                                    No. Your designer will not charge you for site visits, but site visits are limited. Please speak to your designer to know more.
+                                </p>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="panel panel-default">
+                            <div class="panel-heading p-3 mb-3">
+                              <h3 class="panel-title">
+                                <a class="collapsed" onclick="showQues('collapse13')">
+                                   What is covered under the final project cost?
+                                </a>
+                              </h3>
+                            </div>
+                            <div id="collapse13" class="panel-collapse collapse">
+                              <div class="panel-body px-3 mb-4">
+                                <p>
+                                    Final cost of your home interior includes everything - furniture and products, design and management fee, charges for services, delivery and installation and taxes.
+                                </p>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="panel panel-default">
+                            <div class="panel-heading p-3 mb-3">
+                              <h3 class="panel-title">
+                                <a class="collapsed" onclick="showQues('collapse14')">
+                                   What is design and management fee?
+                                </a>
+                              </h3>
+                            </div>
+                            <div id="collapse14" class="panel-collapse collapse">
+                              <div class="panel-body px-3 mb-4">
+                                <p>
+                                    We believe in complete transparency, which is why we disclose actual product and service costs to you with no hidden costs for design and project management.
+                                    Therefore, we charge a flat 8% of your project value to compensate for your designer's time spent to design and project management.
+                                </p>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="panel panel-default">
+                            <div class="panel-heading p-3 mb-3">
+                              <h3 class="panel-title">
+                                <a class="collapsed" onclick="showQues('collapse15')">
+                                   Why is the final qoutation different from the initial qoutation?
+                                </a>
+                              </h3>
+                            </div>
+                            <div id="collapse15" class="panel-collapse collapse">
+                              <div class="panel-body px-3 mb-4">
+                                <p>
+                                    The initial quotation from your designer is a ballpark figure to give you an idea of how much it might cost to design the interiors of your home.
+                                    As you start deciding  on designs, materials, furniture and products, this qoutation may change (higher or lower than initial estimations) depending on your choices.
+                                </p>
                               </div>
                             </div>
                           </div>
                         </div>
                     
                     </div>
-                  </section>
-
-
-
-
-
-                  <div>
-                    <h2>What do I need to keep in mind before starting my project ?</h2>
-                    <p>For the first design consultation, we suggest you carry your floor plan, any inspiration, 
-                        and be prepared to discuss the requirements, your lifestyle and personality in detail with your designer. Having a budget in mind is extremely helpful.</p>
-                  </div>
-
-                  <h2>What should I expect from my design consultation ?</h2>
-                  <p>You'll be discussing your home needs, design goals, and ways to improve and 
-                      utilize the space. After the consultation, your designer will share a personalised
-                      design proposal with estimated cost.
-                  </p>
-
-                  <h2>What is a design concept/proposal and what will be included in it?</h2>
-                  <p>Our designer will put together references designs, color palettes and moodboards so that you
-                      can glimpse what your home could look like. Along with the design concept, a tentative BoQ(Bill of Quantities) with furniture, products and home service costing will be shared.
-                  </p>
-
-                  <h2>What is a BOQ ?</h2>
-                  <p>A BOQ is a Bill of Quantities(BOQ), which is an itemised sheet of all products, furniture, services and their costs.</p>
-
-                  <h2>Where does Dwellings source furniture and products from ?</h2>
-                  <p>We've curated an extensice catalogue where you </p>
-          </div>
+                  </section>    
+                  <table class="table" style="width: 75%;margin: auto;border: 1px solid gray;">
+                      <th>Type of Orders</th>
+                      <th>Execution Stage 1</th>
+                      <th>Execution Stage 2</th>
+                      <th>Handover/Installation</th>
+                      <tr>
+                          <td>Civil & MEP (Mechanical, Electrical & Plumbing)</td>
+                          <td>MEP base work & POP completion</td>
+                          <td>1st coat of paint & tiling</td>
+                          <td>MEP fixture & fittings, final painting & hand over</td>
+                      </tr>
+                      <tr>
+                        <td>Custom Furniture (Workshop)</td>
+                        <td>Carcass QC completion</td>
+                        <td>Before delivery of products</td>
+                        <td>Installation & hand over</td>
+                    </tr>
+                    <tr>
+                        <td>Custom Furniture (On-Site)</td>
+                        <td>Wood framework completion</td>
+                        <td>Before wood finishing work is done</td>
+                        <td>Finishing & hand over</td>
+                    </tr>
+                    <tr>
+                        <td>Civil, MEP & Custom Furniture</td>
+                        <td>MEP base work, POP & wood framework completion</td>
+                        <td>1st coat of paint & tiling and wood finishing works</td>
+                        <td>Finishing & hand over</td>
+                    </tr>
+                  </table>
+                  <div style="width: 100%;height: 30px;"></div>
           <div id="blackFrame" class="container-fluid black-frame black-frame-container-hidden">
             <div class="container black-frame-container black-frame-container-hidden">
               <nav class="navbar navbar-expand-md bg-light sticky-top" style="justify-content: space-between;padding: 5px 3px;width: 100%;border-radius: 5px;position: relative;">
@@ -256,7 +465,7 @@
             <br> --> 
             <div style="display: inline-flex;width: 100%;">
             <a class="navbar-brand" href="#" style="padding:0px;margin: 0px;">
-                  <img src="images/logo3.png" alt="Logo" style="width:170px;">
+                  <img src="images/logo3.png" alt="Logo" style="width:170px;height: 71px;">
                 </a>
               <!-- <a class="navbar-brand" id="headLink" href="#banner" style="color: gold;padding: 0px;margin: 0px;font-size: 28px;">Dwellings</a> 
             
@@ -299,8 +508,12 @@
         </footer>
         <script src="js.js"></script>
         <script>
-            function showQues(){
-                $("#collapse0").addClass("show")
+            function showQues(element){
+                if($("#"+element).css("display")=="none"){
+                    $("#"+element).slideDown(300);
+                }else{
+                    $("#"+element).slideUp(300);
+                }
             }
         </script>
         </body>
