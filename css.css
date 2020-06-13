@@ -1,0 +1,289 @@
+html {
+	-webkit-font-smoothing: antialiased!important;
+	-moz-osx-font-smoothing: grayscale!important;
+	-ms-font-smoothing: antialiased!important;
+}
+body {
+  font-family: "Trebuchet MS", Helvetica, sans-serif;
+}
+            .navigation-link{
+                color: grey;
+            }
+            .navigation-link:hover{
+                color: grey;
+            }
+            .btn-custom{
+                background-color: gold;
+                height: 40px;
+                border-radius: 27px;
+                color: black;
+                font-size: 16px;
+                font-weight: 500;
+                letter-spacing: 1px;
+                line-height: 40px;
+                text-transform: uppercase;
+                text-align: center;
+                width: 200px;
+                margin: 40px auto;
+                cursor: pointer;
+                box-shadow: 0px 0px 7px 3px #d5d836a6;
+            }
+            .btn-custom:hover{
+                
+            }
+            .about-us-div{
+                text-align: center;
+                border: 5px solid gold;
+                border-radius: 50%;
+                height: 60px;
+                width: 60px;
+                margin: auto;
+                line-height: 45px;;
+            }
+            .about-dash{
+                position: absolute;
+                top:60px;
+                border: 1px dashed gray;
+            }
+            .about-us-div:hover{
+                
+            }
+            .black-frame{
+                height: 100%;
+                position: fixed;
+                top: 0px;
+                left: 0px;
+                z-index:9999;
+                background: #0000009c;
+                overflow: auto;
+            }
+            .black-frame-container{
+                position: relative;
+                top: 10%;
+                text-align: center;
+                background: white;
+                width: 80%;
+                border-radius:10px;
+                box-shadow: 0px 0px 7px 3px gold;
+                padding:0px 10px 10px 10px;
+                margin: auto;
+                animation: slide 1s ease 3.5s forwards;
+                visibility: hidden;
+            }
+            .black-frame-container #form{
+                text-align: left;
+            }
+            .black-frame-container-hidden {
+            visibility: hidden;
+            opacity: 0;
+            transition: visibility 5s, opacity 2s linear;
+          }
+          .black-frame-container-show {
+            visibility: visible;
+            opacity: 1;
+            transition: visibility 5s, opacity 0.5s linear;
+          }
+.progressbar {
+counter-reset: step;
+padding: 2em 0;
+height: 11em;
+margin-bottom: 0px;
+}
+.progressbar li{
+list-style-type: none;
+float: left;
+width: 20%;
+position:relative;
+text-align: center;
+font-weight: 600;
+color: gray;
+}
+.progressbar li:before {
+height:50px;
+width:50px;
+line-height: 45px;
+border: 2px solid gray;
+display:block;
+text-align: center;
+margin: 0 auto 10px auto;
+border-radius: 50%;
+background-color: white;
+box-shadow: 0px 0px 10px 2px gray;
+}
+.progressbar li:after {
+/* CSS for creating horizontal line*/
+content:'';
+position: absolute;
+width:100%;
+height:2px;
+background-color: black;
+top: 25px;
+left: -50%;
+z-index: -1;
+}
+.progressbar li:first-child:after {
+content:none;
+}
+/* .progressbar li:hover {
+color:gold;
+}
+.progressbar li:hover:before {
+border-color:gold;
+} */
+.progressbar li span{
+  color: grey;
+}
+.step{}
+.step::before{
+    border-color: gold !important;
+}
+.progressbar li.call:before{
+    font-family: 'FontAwesome';
+    content: '\f2a0';
+    transform:rotate(-30deg);
+    font-size: x-large;
+}
+.progressbar li.deal:before{
+    font-family: 'FontAwesome';
+    content: '\f02d';
+    font-size: x-large;
+}
+.progressbar li.cart:before{
+    font-family: 'FontAwesome';
+    content: '\f217';
+    font-size: x-large;
+}
+.progressbar li.warning:before{
+    font-family: 'FontAwesome';
+    content: '\f071';
+    font-size: x-large;
+}
+.progressbar li.login:before{
+    font-family: 'FontAwesome';
+    content: '\f090';
+    font-size: x-large;
+}
+.step-v {
+  
+  padding: 10px;
+  flex-direction: row;
+  text-align: center;
+  background-color: cream;
+}
+
+.v-stepper {
+  position: relative;
+/*   visibility: visible; */
+margin-bottom: 10px;
+}
+
+
+/* regular step */
+.step-v .circle {
+  background-color: white;
+  border: 3px solid gray;
+  border-radius: 100%;
+  width: 50px;    /* +6 for border */
+  height: 50px;
+  display: inline-block;
+  text-align: center;
+  box-shadow: 0px 0px 10px 2px gray;
+}
+
+.step-v .line {
+    top: 50px;
+  left: 24px;
+/*   height: 120px; */
+  height: 100%;
+    
+    position: absolute;
+    border-left: 3px solid gray;
+}
+
+.step-v.completed .circle {
+  visibility: visible;
+  background-color:gold;
+  border-color: gold;
+}
+
+.step-v.completed .line {
+  border-left: 3px solid gold;
+}
+
+.step-v.active .circle {
+visibility: visible;
+  border-color: gold;
+}
+
+.step-v.empty .circle {
+    visibility: hidden;
+}
+
+.step-v.empty .line {
+/*     visibility: hidden; */
+/*   height: 150%; */
+  top: 0;
+  height: 150%;
+}
+
+
+.step-v:last-child .line {
+  border-left: 3px solid white;
+  z-index: -1; /* behind the circle to completely hide */
+}
+
+.content {
+  display: inline-block;
+}
+.content h3{
+    color: gray;
+}
+.content h5{
+    color: gray;
+    font-size: 18px;
+}
+.iti--container{
+  z-index: 9999;
+}
+.iti{
+  width: 100%;
+}
+.card{
+  margin: 10px;
+  box-shadow: 0px 0px 10px 2px gray;
+}
+.dropdown-item .active{
+  background-color: gold;
+}
+#dwellers-1 img{
+    width: 300px;
+    height: 300px;
+}
+#dwellers-2 img{
+    width: 300px;
+    height: 300px;
+}
+#dwellers-3 img{
+    width: 300px;
+    height: 300px;
+}
+#dwellers-4 img{
+    width: 300px;
+    height: 300px;
+}
+#dwellers-5 img{
+    width: 300px;
+    height: 300px;
+}
+#dwellers-6 img{
+    width: 300px;
+    height: 300px;
+}
+.example::-webkit-scrollbar {
+    display: none;
+  }
+  
+  /* Hide scrollbar for IE and Edge */
+  .example {
+    -ms-overflow-style: none;
+  }
