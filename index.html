@@ -180,17 +180,15 @@ border-color:gold;
 .step-v {
   
   padding: 10px;
-  
-  display: flex;
   flex-direction: row;
-  justify-content: flex-start;
-  
+  text-align: center;
   background-color: cream;
 }
 
 .v-stepper {
   position: relative;
 /*   visibility: visible; */
+margin-bottom: 10px;
 }
 
 
@@ -249,7 +247,6 @@ visibility: visible;
 }
 
 .content {
-  margin-left: 20px;
   display: inline-block;
 }
 .content h3{
@@ -265,7 +262,10 @@ visibility: visible;
 .iti{
   width: 100%;
 }
-
+.card{
+  margin: 10px;
+  box-shadow: 0px 0px 10px 2px gray;
+}
         </style>
     </head>
     <body style="background:#d6d6d6;">
@@ -363,81 +363,105 @@ visibility: visible;
                       </ul>
                       </nav>
                     <div class="container-fluid row" style="background:#feffd1;margin: 0px;">
-                      <div class="col-xl-6 col-lg-6 col-md-6">
-                        <div style="height: 30px;"></div>
-                      <div class="step-v active">
-                        <div class="v-stepper">
-                          <div class="circle"><i class="fa fa-inr" style="font-size: 35px;color: gray;line-height: 45px;" aria-hidden="true"></i></div>
-                          <!-- <div class="line"></div> -->
+                      <div style="height: 30px;width: 100%  ;"></div>
+                      <div class="col-xl-6 col-lg-6 col-md-12">
+                        <div class="row" style="justify-content: center;">
+                          <div class="col-xl-5 col-lg-5 col-md-5 card">
+                            <div class="step-v active">
+                              <div class="v-stepper">
+                                <div class="circle"><i class="fa fa-inr" style="font-size: 35px;color: gray;line-height: 45px;" aria-hidden="true"></i></div>
+                                <!-- <div class="line"></div> -->
+                              </div>
+                          
+                              <div class="content">
+                                <h3>Price</h3><h5>Transparent Pricing</h5>
+                              </div>
+                          </div>
+                          </div>
+                          <div class="col-xl-5 col-lg-5 col-md-5 card">
+                            <div class="step-v active">
+                              <div class="v-stepper">
+                                <div class="circle"><i class="fa fa-home" style="font-size: 35px;color: gray;line-height: 45px;" aria-hidden="true"></i></div>
+                                <!-- <div class="line"></div> -->
+                              </div>
+                          
+                              <div class="content">
+                                <h3>Design</h3><h5>Personalised designs with 3D visuals</h5>
+                              </div>
+                          </div>
+                          </div>
                         </div>
-                  
-                        <div class="content">
-                          <h3>Price</h3><h5>Transparent Pricing</h5>
+                        <div class="row" style="justify-content: center;">
+                          <div class="col-xl-5 col-lg-5 col-md-5 card">
+                            <div class="step-v active">
+                              <div class="v-stepper">
+                                <div class="circle"><i class="fa fa-clock-o" style="font-size: 35px;color: gray;line-height: 45px;" aria-hidden="true"></i></div>
+                                <!-- <div class="line"></div> -->
+                              </div>
+                          
+                              <div class="content">
+                                <h3>Timelines</h3><h5>60 Days Installation*</h5>
+                              </div>
+                          </div>
+                          </div>
+                          <div class="col-xl-5 col-lg-5 col-md-5 card">
+                            <div class="step-v active">
+                              <div class="v-stepper">
+                                <div class="circle"><i class="fa fa-star" style="font-size: 35px;color: gray;line-height: 45px;" aria-hidden="true"></i></div>
+                                <!-- <div class="line"></div> -->
+                              </div>
+                          
+                              <div class="content">
+                                <h3>Quality</h3><h5>100+ Quality checks</h5><h6>Dedicated Project Manager</h6>
+                              </div>
+                          </div>
+                          </div>
                         </div>
-                    </div>
-                    <div class="step-v active">
-                        <div class="v-stepper">
-                          <div class="circle"><i class="fa fa-home" style="font-size: 35px;color: gray;line-height: 45px;" aria-hidden="true"></i></div>
-                          <!-- <div class="line"></div> -->
+                      </div>
+                      <div class="col-xl-6 col-lg-6 col-md-12">
+                        <div class="row" style="justify-content: center;">
+                          <div class="col-xl-5 col-lg-5 col-md-5 card">
+                            <div class="step-v active">
+                              <div class="v-stepper">
+                                <div class="circle"><i class="fa fa-life-ring" style="font-size: 35px;color: gray;line-height: 45px;" aria-hidden="true"></i></div>
+                                <!-- <div class="line"></div> -->
+                              </div>
+                        
+                              <div class="content">
+                                <h3>Warranty</h3><h5>Upto 5 years Warranty*</h5>
+                              </div>
+                          </div>
+                          </div>
+                          <div class="col-xl-5 col-lg-5 col-md-5 card">
+                            <div class="step-v active">
+                              <div class="v-stepper">
+                                <div class="circle"><i class="fa fa-wrench" style="font-size: 35px;color: gray;line-height: 45px;" aria-hidden="true"></i></div>
+                                <!-- <div class="line"></div> -->
+                              </div>
+                        
+                              <div class="content">
+                                <h3>After Sales Services</h3><h5>Dedicated team for quick response</h5>
+                              </div>
+                          </div>
+                          </div>
                         </div>
-                  
-                        <div class="content">
-                          <h3>Design</h3><h5>Personalised designs with 3D visuals</h5>
+                        <div class="row" style="justify-content: center;">
+                          <div class="col-xl-5 col-lg-5 col-md-5 card">
+                            <div class="step-v active">
+                              <div class="v-stepper">
+                                <div class="circle"><i class="fa fa-globe" style="font-size: 35px;color: gray;line-height: 45px;" aria-hidden="true"></i></div>
+                              </div>
+                        
+                              <div class="content">
+                                <h3>Hassel Free Experince</h3><h5>Free Online Consultation</h5><h6>5% Booking Charges</h6>
+                              </div>
+                          </div>
+                          </div>
+                          <div class="col-xl-5 col-lg-5 col-md-5 card">
+                            <img src="images/logo3.png" alt="Logo" style="width:100%">
+                          </div>
                         </div>
-                    </div>
-                    <div class="step-v active">
-                        <div class="v-stepper">
-                          <div class="circle"><i class="fa fa-clock-o" style="font-size: 35px;color: gray;line-height: 45px;" aria-hidden="true"></i></div>
-                          <!-- <div class="line"></div> -->
-                        </div>
-                  
-                        <div class="content">
-                          <h3>Timelines</h3><h5>60 Days Installation*</h5>
-                        </div>
-                    </div>
-                    <div class="step-v active">
-                        <div class="v-stepper">
-                          <div class="circle"><i class="fa fa-star" style="font-size: 35px;color: gray;line-height: 45px;" aria-hidden="true"></i></div>
-                          <!-- <div class="line"></div> -->
-                        </div>
-                  
-                        <div class="content">
-                          <h3>Quality</h3><h5>100+ Quality checks</h5><h5>Dedicated Project Manager</h5>
-                        </div>
-                    </div>
-                  </div>
-                  <div class="col-xl-6 col-lg-6 col-md-6">
-                    <div style="height: 30px;" class="d-none d-md-block"></div>
-                    <div class="step-v active">
-                        <div class="v-stepper">
-                          <div class="circle"><i class="fa fa-life-ring" style="font-size: 35px;color: gray;line-height: 45px;" aria-hidden="true"></i></div>
-                          <!-- <div class="line"></div> -->
-                        </div>
-                  
-                        <div class="content">
-                          <h3>Warranty</h3><h5>Upto 5 years Warranty*</h5>
-                        </div>
-                    </div>
-                    <div class="step-v active">
-                        <div class="v-stepper">
-                          <div class="circle"><i class="fa fa-wrench" style="font-size: 35px;color: gray;line-height: 45px;" aria-hidden="true"></i></div>
-                          <!-- <div class="line"></div> -->
-                        </div>
-                  
-                        <div class="content">
-                          <h3>After Sales Services</h3><h5>Dedicated team for quick response</h5>
-                        </div>
-                    </div>
-                    <div class="step-v active">
-                        <div class="v-stepper">
-                          <div class="circle"><i class="fa fa-globe" style="font-size: 35px;color: gray;line-height: 45px;" aria-hidden="true"></i></div>
-                        </div>
-                  
-                        <div class="content">
-                          <h3>Hassel Free Experince</h3><h5>Free Online Consultation</h5><h5>5% Booking Charges</h5>
-                        </div>
-                    </div>
-                    </div>
+                      </div>
                   </div>
                 </div>                  
                     </div>
