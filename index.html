@@ -266,39 +266,45 @@ visibility: visible;
   margin: 10px;
   box-shadow: 0px 0px 10px 2px gray;
 }
+.dropdown-item .active{
+  background-color: gold;
+}
         </style>
     </head>
     <body style="background:#d6d6d6;">
         <nav id="mainNav" class="navbar navbar-expand-md bg-light sticky-top" style="justify-content: space-between;background-color: white !important;z-index:8990;">
             <ul class="navbar-nav ">
               <li class="nav-item" style="text-align: center;">
-                <a class="navbar-brand" href="#" style="padding:0px;margin: 0px;">
+                <a class="navbar-brand" style="padding:0px;margin: 0px;">
                     <img src="images/logo3.png" alt="Logo" style="width:170px;">
                   </a>
                 <!-- <a class="navbar-brand" id="headLink" href="#banner" style="color: gold;padding: 0px;margin: 0px;font-size: 28px;">Dwellings</a> 
                 <br>
                 <span style="color: grey;font-size: 17px;text-align: right;">Reimaging your space</span>-->
               </li>
-              <li id="toggleMenu1" class="nav-item d-none d-md-flex">
-                <a id="toggleLink1" class="nav-link navigation-link" href="#aboutUs" onclick="toggleMenu(true)">Offerings</a>
-              </li>
               <li id="toggleMenu2" class="nav-item dropdown d-none d-md-flex">
-                <a class="nav-link dropdown-toggle navigation-link" onclick="toggleDown()" style="color: grey;">
-                  Cities
+                <a class="nav-link dropdown-toggle navigation-link" onclick="toggleDown('dropdownMenu1')" style="color: grey;cursor: pointer;">
+                  Offerings  Cities
                 </a>
-                <div id="dropdownMenu" class="dropdown-menu" style="top:70%;position: absolute;font-size: 14px;">
-                  <a class="dropdown-item navigation-link" href="#">Delhi</a>
-                  <a class="dropdown-item navigation-link" href="#">Gurugram</a>
-                  <a class="dropdown-item navigation-link" href="#">Noida</a>
-                  <a class="dropdown-item navigation-link" href="#">Ghaziabad</a>
-                  <a class="dropdown-item navigation-link" href="#">Kanpur</a>
+                <div id="dropdownMenu1" class="dropdown-menu" style="top:70%;position: absolute;font-size: 14px;">
+                  <a class="dropdown-item navigation-link">Delhi</a>
+                  <a class="dropdown-item navigation-link">Gurugram</a>
+                  <a class="dropdown-item navigation-link">Noida</a>
+                  <a class="dropdown-item navigation-link">Ghaziabad</a>
+                  <a class="dropdown-item navigation-link">Kanpur</a>
                 </div>
               </li>
               <li id="toggleMenu7" class="nav-item d-none d-md-flex">
-                <a id="toggleLink7" class="nav-link navigation-link" href="#" onclick="toggleMenu(true)">Dwellers</a>
+                <a id="toggleLink7" class="nav-link navigation-link" href="#">Dwellers</a>
               </li>
-              <li id="toggleMenu8" class="nav-item d-none d-md-flex">
-                <a id="toggleLink8" class="nav-link navigation-link" href="#" onclick="toggleMenu(true)">More</a>
+              <li id="toggleMenu8" class="nav-item dropdown d-none d-md-flex">
+                <a class="nav-link dropdown-toggle navigation-link" toggle-data="#dropdownMenu1"  onclick="toggleDown('dropdownMenu2')" style="color: grey;cursor: pointer;">
+                  More
+                </a>
+                <div id="dropdownMenu2" class="dropdown-menu" style="top:70%;position:absolute;font-size: 14px;">
+                  <a id="toggleLink1" class="dropdown-item navigation-link" href="#aboutUs" onclick="toggleMenu(true)">How we work ?</a>
+                  <a id="toggleLink2" class="dropdown-item navigation-link" href="#works">Why Dwellers ?</a>
+                </div>
               </li>
             </ul>
             <ul class="navbar-nav ">
@@ -342,7 +348,7 @@ visibility: visible;
                 <nav class="navbar navbar-expand-md bg-light sticky-top" style="justify-content: space-between;top:80px;height: 50px;box-shadow: 0px 2px 10px 1px gray;">
                     <ul class="navbar-nav ">
                       <li class="nav-item">
-                        <a id="toggleLink3" class="navbar-brand" href="#aboutUs" style="color: grey;font-size: 18px;">How we work ?</a>
+                        <a id="toggleLink1" class="navbar-brand" href="#aboutUs" style="color: grey;font-size: 18px;">How we work ?</a>
                       </li>
                       </ul>
                       </nav>
@@ -358,7 +364,7 @@ visibility: visible;
                 <nav class="navbar navbar-expand-md bg-light sticky-top" style="justify-content: space-between;top:80px;height: 50px;box-shadow: 0px 2px 10px 1px gray;">
                     <ul class="navbar-nav ">
                       <li class="nav-item">
-                        <a class="navbar-brand" href="#" style="color: grey;font-size: 18px;">Why Dwellings ?</a>
+                        <a id="toggleLink2" class="navbar-brand" href="#works" style="color: grey;font-size: 18px;">Why Dwellings ?</a>
                       </li>
                       </ul>
                       </nav>
@@ -458,7 +464,7 @@ visibility: visible;
                           </div>
                           </div>
                           <div class="col-xl-5 col-lg-5 col-md-5 card">
-                            <img src="images/logo3.png" alt="Logo" style="width:100%">
+                            <img src="images/logo3.png" alt="Logo" style="width:100%;margin: auto;">
                           </div>
                         </div>
                       </div>
@@ -471,7 +477,7 @@ visibility: visible;
                   <nav class="navbar navbar-expand-md bg-light sticky-top" style="justify-content: space-between;padding: 5px 3px;width: 100%;border-radius: 5px;position: relative;">
                     <ul class="navbar-nav ">
                       <li class="nav-item">
-                        <a id="toggleLink3" class="navbar-brand" style="color: gold;font-size: 18px;">Speak to a Designer</a>
+                        <a class="navbar-brand" style="color: gold;font-size: 18px;">Speak to a Designer</a>
                       </li>
                       </ul>
                       <ul class="navbar-nav ">
@@ -521,21 +527,19 @@ visibility: visible;
             <div class="col-sm-12 d-xs-flex d-sm-none" style="border-bottom: 1px solid gray;height: 2px;"></div>
             <div class="col-xl-4 col-lg-4 col-md-4" style="padding:20px">
               <h6 style="color: gray;margin-bottom: 0px;font-size: 18px;">Company</h6>
-              <a id="toggleLink4" class="nav-link navigation-link"  style ="font-size: 16px;padding:20px 0px 10px 0px;" href="#" onclick="toggleMenu(true)">Offerings</a>
-              <a id="toggleLink5" class="nav-link navigation-link" style ="font-size: 16px;padding:10px 0px;" href="#aboutUs" onclick="toggleMenu(true)">How we work ?</a>
-              <a id="toggleLink6" class="nav-link navigation-link" style ="font-size: 16px;padding:10px 0px;" href="#works" onclick="toggleMenu(true)">Why Dwellings ?</a>
-              <a id="toggleLink9" class="nav-link navigation-link" style ="font-size: 16px;padding:10px 0px;" href="#works" onclick="toggleMenu(true)">Dwellers</a>
-              <a id="toggleLink10" class="nav-link navigation-link" style ="font-size: 16px;padding:10px 0px;" href="#works" onclick="toggleMenu(true)">More</a>
-              <a class="nav-link dropdown-toggle navigation-link" style ="font-size: 16px;color: gray;padding:10px 0px;" onclick="toggleDownFoot()">
-                Cities
+              <a class="nav-link dropdown-toggle navigation-link" style ="font-size: 16px;color: gray;padding:10px 0px;cursor: pointer;" onclick="toggleDownFoot('dropdownMenu3')">
+                Offerings  Cities
               </a>
-              <div id="dropdownMenu1" class="dropdown-menu" style="top:30%;left:2%;position: absolute;right:0;font-size:14px;width: 30%;min-width: 5em;">
-                <a class="dropdown-item navigation-link" href="#">Delhi</a>
-                <a class="dropdown-item navigation-link" href="#">Gurugram</a>
-                <a class="dropdown-item navigation-link" href="#">Noida</a>
-                <a class="dropdown-item navigation-link" href="#">Ghaziabad</a>
-                <a class="dropdown-item navigation-link" href="#">Kanpur</a>
+              <div id="dropdownMenu3" class="dropdown-menu" style="top:30%;left:2%;position: absolute;right:0;font-size:14px;width: 30%;min-width: 5em;">
+                <a class="dropdown-item navigation-link">Delhi</a>
+                <a class="dropdown-item navigation-link">Gurugram</a>
+                <a class="dropdown-item navigation-link">Noida</a>
+                <a class="dropdown-item navigation-link">Ghaziabad</a>
+                <a class="dropdown-item navigation-link">Kanpur</a>
               </div>
+              <a class="nav-link navigation-link" style ="font-size: 16px;padding:10px 0px;" href="#">Dwellers</a>
+              <a id="toggleLink1" class="nav-link navigation-link" style ="font-size: 16px;padding:10px 0px;" href="#aboutUs">How we work ?</a>
+              <a id="toggleLink2" class="nav-link navigation-link" style ="font-size: 16px;padding:10px 0px;" href="#works">Why Dwellings ?</a>
             </div>
             <div class="col-sm-12 d-xs-flex d-sm-none" style="border-bottom: 1px solid gray;height: 2px;"></div>
             <div class="col-xl-4 col-lg-4 col-md-4" style="padding:20px">
@@ -554,12 +558,6 @@ visibility: visible;
           </footer>
           <script>
             function toggleMenu(control){
-                var toggleMenu1 = document.getElementById("toggleMenu1");
-                if(toggleMenu1.classList.contains('d-none')){
-                    toggleMenu1.classList.remove('d-none')
-                }else{
-                    toggleMenu1.classList.add('d-none')
-                }
                 var toggleMenu2 = document.getElementById("toggleMenu2");
                 if(toggleMenu2.classList.contains('d-none')){
                     toggleMenu2.classList.remove('d-none')
@@ -579,17 +577,31 @@ visibility: visible;
                     toggleMenu8.classList.add('d-none')
                 }
             }
-            function toggleDown(){
-                var dropdownMenu = document.getElementById("dropdownMenu");
+            function toggleDown(element){
+              if(element=='dropdownMenu1'){
+                var dropdownMenu = document.getElementById('dropdownMenu1');
+                var dropdownMenu2 = document.getElementById('dropdownMenu2');
                 if(dropdownMenu.style.display=="none" || dropdownMenu.style.display==""){
                     dropdownMenu.style.display="block";
+                    dropdownMenu2.style.display="none";
                 }
                 else{
                     dropdownMenu.style.display="none";
                 }
+              }else{
+                var dropdownMenu = document.getElementById('dropdownMenu2');
+                var dropdownMenu2 = document.getElementById('dropdownMenu1');
+                if(dropdownMenu.style.display=="none" || dropdownMenu.style.display==""){
+                    dropdownMenu.style.display="block";
+                    dropdownMenu2.style.display="none";
+                }
+                else{
+                    dropdownMenu.style.display="none";
+              }
+              }
             }
             function toggleDownFoot(){
-                var dropdownMenu = document.getElementById("dropdownMenu1");
+                var dropdownMenu = document.getElementById("dropdownMenu3");
                 if(dropdownMenu.style.display=="none" || dropdownMenu.style.display==""){
                     dropdownMenu.style.display="block";
                 }
@@ -633,19 +645,20 @@ visibility: visible;
                     stepByStep()
                 },2000);
             }
-            $("#toggleLink1,#toggleLink2,#toggleLink3,#headLink,#toggleLink5,#toggleLink6").click(function() {
+            $("#toggleLink1,#toggleLink2").click(function() {
                 var sectionTo = $(this).attr('href');
                 $('html, body').animate({
                     scrollTop: $(sectionTo).offset().top
                 }, 2000);
             });
             $(window).scroll(function(){
-                document.getElementById("dropdownMenu").style.display="none";
+                //document.getElementById("dropdownMenu").style.display="none";
                 document.getElementById("dropdownMenu1").style.display="none";
+                document.getElementById("dropdownMenu2").style.display="none";
                 var mainNav = document.getElementById("mainNav");
                 var secondDiv = document.getElementById("aboutUs");
                 if(mainNav.offsetTop + mainNav.offsetHeight > document.getElementById("aboutUs").offsetTop){
-                    document.getElementById("toggleMenu1").classList.add('d-none');
+                    //document.getElementById("toggleMenu1").classList.add('d-none');
                     document.getElementById("toggleMenu2").classList.add('d-none');
                     document.getElementById("toggleMenu7").classList.add('d-none');
                     document.getElementById("toggleMenu8").classList.add('d-none');
