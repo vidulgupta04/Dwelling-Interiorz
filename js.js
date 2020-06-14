@@ -126,6 +126,9 @@
               preferredCountries: ["in","us","gb"],
               separateDialCode:false
             });
+            $("#aboutUs").focus(function(){
+                debugger;
+            })
             $(document).mouseup(function(e) 
                 {
                     var container = $(".nav-link");
