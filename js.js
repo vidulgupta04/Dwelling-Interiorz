@@ -1,4 +1,10 @@
  function toggleMenu(control){
+                var toggleMenu1 = document.getElementById("toggleMenu1");
+                if(toggleMenu1.classList.contains('d-none')){
+                    toggleMenu1.classList.remove('d-none')
+                }else{
+                    toggleMenu1.classList.add('d-none')
+                }
                 var toggleMenu2 = document.getElementById("toggleMenu2");
                 if(toggleMenu2.classList.contains('d-none')){
                     toggleMenu2.classList.remove('d-none')
@@ -20,34 +26,33 @@
             }
             function toggleDown(element){
               if(element=='dropdownMenu1'){
-                var dropdownMenu = document.getElementById('dropdownMenu1');
-                var dropdownMenu2 = document.getElementById('dropdownMenu2');
-                if(dropdownMenu.style.display=="none" || dropdownMenu.style.display==""){
-                    dropdownMenu.style.display="block";
-                    dropdownMenu2.style.display="none";
+                if($("#dropdownMenu1").css("display")=="none" || $("#dropdownMenu1").css("display")==""){
+                    $("#dropdownMenu1").slideDown(300);  
+                    $("#dropdownMenu2").slideUp(300);
+                    $("#dropdownMenu3").slideUp(300);   
                 }
                 else{
-                    dropdownMenu.style.display="none";
+                    $("#dropdownMenu1").slideUp(300);  
                 }
               }else{
-                var dropdownMenu = document.getElementById('dropdownMenu2');
-                var dropdownMenu2 = document.getElementById('dropdownMenu1');
-                if(dropdownMenu.style.display=="none" || dropdownMenu.style.display==""){
-                    dropdownMenu.style.display="block";
-                    dropdownMenu2.style.display="none";
+                if($("#dropdownMenu2").css("display")=="none" || $("#dropdownMenu2").css("display")==""){
+                    $("#dropdownMenu2").slideDown(300);  
+                    $("#dropdownMenu1").slideUp(300);
+                    $("#dropdownMenu3").slideUp(300);   
                 }
                 else{
-                    dropdownMenu.style.display="none";
+                    $("#dropdownMenu2").slideUp(300);  
               }
               }
             }
             function toggleDownFoot(){
-                var dropdownMenu = document.getElementById("dropdownMenu3");
-                if(dropdownMenu.style.display=="none" || dropdownMenu.style.display==""){
-                    dropdownMenu.style.display="block";
+                if($("#dropdownMenu3").css("display")=="none" || $("#dropdownMenu3").css("display")==""){
+                    $("#dropdownMenu3").slideDown(300);  
+                    $("#dropdownMenu1").slideUp(300);  
+                    $("#dropdownMenu2").slideUp(300);  
                 }
                 else{
-                    dropdownMenu.style.display="none";
+                    $("#dropdownMenu3").slideUp(300);  
                 }
             }
             function closeBlackFrame(){
@@ -86,6 +91,14 @@
                     stepByStep()
                 },2000);
             }
+            function openDiv(element){
+               if($("#"+element+" .example").css("display")=="none"){
+                    $("#"+element+" .example").slideDown(300);
+                    $("#"+element+" .example").css("display","inline-flex");
+               }else{
+                $("#"+element+" .example").slideUp(300);
+               }
+            }
             $("#toggleLink1,#toggleLink2").click(function() {
                 var sectionTo = $(this).attr('href');
                 $('html, body').animate({
@@ -93,17 +106,17 @@
                 }, 2000);
             });
             $(window).scroll(function(){
-                //document.getElementById("dropdownMenu").style.display="none";
-                document.getElementById("dropdownMenu1").style.display="none";
-                document.getElementById("dropdownMenu2").style.display="none";
-                var mainNav = document.getElementById("mainNav");
+                $("#dropdownMenu3").slideUp(300);  
+                $("#dropdownMenu1").slideUp(300);  
+                $("#dropdownMenu2").slideUp(300); 
+                /* var mainNav = document.getElementById("mainNav");
                 var secondDiv = document.getElementById("aboutUs");
                 if(mainNav.offsetTop + mainNav.offsetHeight > document.getElementById("aboutUs").offsetTop){
-                    //document.getElementById("toggleMenu1").classList.add('d-none');
+                    document.getElementById("toggleMenu1").classList.add('d-none');
                     document.getElementById("toggleMenu2").classList.add('d-none');
                     document.getElementById("toggleMenu7").classList.add('d-none');
                     document.getElementById("toggleMenu8").classList.add('d-none');
-                }
+                } */
             })
             stepByStep();
             $("#mobile").intlTelInput({
@@ -113,3 +126,15 @@
               preferredCountries: ["in","us","gb"],
               separateDialCode:false
             });
+            $(document).mouseup(function(e) 
+                {
+                    var container = $(".nav-link");
+
+                    // if the target of the click isn't the container nor a descendant of the container
+                    if (!container.is(e.target) && container.has(e.target).length === 0) 
+                    {
+                        $("#dropdownMenu3").slideUp(300);  
+                        $("#dropdownMenu1").slideUp(300);  
+                        $("#dropdownMenu2").slideUp(300);  
+                    }
+                });

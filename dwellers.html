@@ -16,22 +16,27 @@
             .navbar-brand{
                 margin: 0px;
             }
+            .navbar-brand::after{
+              font-family:'FontAwesome';
+              content:'\f107';
+              margin-left: 10px;
+  }
         </style>
     </head>
     <body style="background:#d6d6d6;">
         <nav id="mainNav" class="navbar navbar-expand-md bg-light sticky-top" style="justify-content: space-between;background-color: white !important;z-index:8990;">
             <ul class="navbar-nav ">
               <li class="nav-item" style="text-align: center;">
-                <a class="navbar-brand" style="padding:0px;margin: 0px;">
+                <a class="" href="index.html" style="padding:0px;margin: 0px;">
                     <img src="images/logo3.png" alt="Logo" style="width:170px;">
                   </a>
-                <!-- <a class="navbar-brand" id="headLink" href="#banner" style="color: gold;padding: 0px;margin: 0px;font-size: 28px;">Dwellings</a> 
-                <br>
-                <span style="color: grey;font-size: 17px;text-align: right;">Reimaging your space</span>-->
               </li>
-              <li id="toggleMenu2" class="nav-item dropdown d-none d-md-flex">
+              <li id="toggleMenu1" class="nav-item d-none d-md-flex" style="margin: auto;">
+                <a class="nav-link navigation-link" href="offering.html">Offerings</a>
+              </li>
+              <li id="toggleMenu2" class="nav-item dropdown d-none d-md-flex" style="margin: auto;">
                 <a class="nav-link dropdown-toggle navigation-link" onclick="toggleDown('dropdownMenu1')" style="color: grey;cursor: pointer;">
-                  Offerings  Cities
+                  Cities
                 </a>
                 <div id="dropdownMenu1" class="dropdown-menu" style="top:70%;position: absolute;font-size: 14px;">
                   <a class="dropdown-item navigation-link">Delhi</a>
@@ -41,16 +46,17 @@
                   <a class="dropdown-item navigation-link">Kanpur</a>
                 </div>
               </li>
-              <li id="toggleMenu7" class="nav-item d-none d-md-flex">
+              <li id="toggleMenu7" class="nav-item d-none d-md-flex" style="margin: auto;">
                 <a id="toggleLink7" class="nav-link navigation-link" href="dwellers.html">Dwellers</a>
               </li>
-              <li id="toggleMenu8" class="nav-item dropdown d-none d-md-flex">
+              <li id="toggleMenu8" class="nav-item dropdown d-none d-md-flex" style="margin: auto;">
                 <a class="nav-link dropdown-toggle navigation-link" toggle-data="#dropdownMenu1"  onclick="toggleDown('dropdownMenu2')" style="color: grey;cursor: pointer;">
                   More
                 </a>
                 <div id="dropdownMenu2" class="dropdown-menu" style="top:70%;position:absolute;font-size: 14px;">
-                  <a id="toggleLink1" class="dropdown-item navigation-link" href="index.html" onclick="toggleMenu(true)">How we work ?</a>
-                  <a id="toggleLink2" class="dropdown-item navigation-link" href="index.html">Why Dwellers ?</a>
+                  <a id="toggleLink3" class="dropdown-item navigation-link" href="aboutUs.html" onclick="toggleMenu(true)">About Us</a>
+                  <a id="toggleLink1" class="dropdown-item navigation-link" href="index.html#aboutUs" onclick="toggleMenu(true)">How we work ?</a>
+                  <a id="toggleLink2" class="dropdown-item navigation-link" href="index.html#works">Why Dwellings ?</a>
                   <a class="dropdown-item navigation-link" href="faq.html">FAQ's</a>
                 </div>
               </li>
@@ -73,14 +79,14 @@
             </ul>
           </nav>
         <div id="dwellers-1" style="background: white;">
-            <nav class="navbar navbar-expand-md bg-light sticky-top" style="justify-content: space-between;top:80px;height: 50px;box-shadow: 0px 2px 10px 1px gray;">
+            <nav class="navbar navbar-expand-md bg-light sticky-top" style="justify-content: space-between;top:80px;height: 60px;overflow: auto;">
                 <ul class="navbar-nav ">
                   <li class="nav-item">
-                    <a  class="navbar-brand" style="color: grey;font-size: 18px;">Dr. Sanjay Kapoor - Gurugram</a>
+                    <a  class="navbar-brand" style="font-size: 20px;" onclick="openDiv('dwellers-1')">Dr. Sanjay Kapoor - Gurugram</a>
                   </li>
                   </ul>
                   </nav>
-            <div class="example" style="display: inline-flex;width: 100%;overflow: auto;margin: 10px 0px;">
+            <div class="example collapse" style="width: 100%;overflow: auto;margin: 10px 0px;">
                 <img class="img-thumbnail" src="images/Gurugram-4/DWK _ Dr. Sanjay Kapoor _ 01.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-4/DWK _ Dr. Sanjay Kapoor _ 02.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-4/DWK _ Dr. Sanjay Kapoor _ 14.jpg">
@@ -91,7 +97,7 @@
                 <img class="img-thumbnail" src="images/Gurugram-4/DWK _ Dr. Sanjay Kapoor _ 26.jpg">
 
             </div>
-            <div class="example" style="display: inline-flex;width: 100%;overflow: auto;margin: 10px 0px">
+            <div class="example collapse" style="width: 100%;overflow: auto;margin: 10px 0px">
                 <img class="img-thumbnail" src="images/Gurugram-4/DWK _ Dr. Sanjay Kapoor _ 05.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-4/DWK _ Dr. Sanjay Kapoor _ 06.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-4/DWK _ Dr. Sanjay Kapoor _ 07.jpg">
@@ -104,7 +110,7 @@
                 
 
             </div>
-            <div class="example" style="display: inline-flex;width: 100%;overflow: auto;margin: 10px 0px">
+            <div class="example collapse" style="width: 100%;overflow: auto;margin: 10px 0px">
                 <img class="img-thumbnail" src="images/Gurugram-4/DWK _ Dr. Sanjay Kapoor _ 03.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-4/DWK _ Dr. Sanjay Kapoor _ 04.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-4/DWK _ Dr. Sanjay Kapoor _ 19.jpg">
@@ -120,14 +126,14 @@
             </div>
         </div>
         <div id="dwellers-2" style="background: white;">
-            <nav class="navbar navbar-expand-md bg-light sticky-top" style="justify-content: space-between;top:80px;height: 50px;box-shadow: 0px 2px 10px 1px gray;">
+          <nav class="navbar navbar-expand-md bg-light sticky-top" style="justify-content: space-between;top:80px;height: 60px;overflow: auto;">
                 <ul class="navbar-nav ">
                   <li class="nav-item">
-                    <a  class="navbar-brand" style="color: grey;font-size: 18px;">Anisha - Indiabulls, Central Park - Gurugram</a>
+                    <a  class="navbar-brand" style="font-size: 20px;" onclick="openDiv('dwellers-2')">Anisha - Indiabulls, Central Park - Gurugram</a>
                   </li>
                   </ul>
                   </nav>
-            <div class="example" style="display: inline-flex;width: 100%;overflow: auto;margin: 10px 0px;">
+            <div class="example collapse" style="width: 100%;overflow: auto;margin: 10px 0px;">
                 <img class="img-thumbnail" src="images/Gurugram-2/GUR_Anisha_01.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-2/GUR_Anisha_03.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-2/GUR_Anisha_04.jpg">
@@ -138,7 +144,7 @@
                 <img class="img-thumbnail" src="images/Gurugram-2/GUR_Anisha_09.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-2/GUR_Anisha_10.jpg">
             </div>
-            <div class="example" style="display: inline-flex;width: 100%;overflow: auto;margin: 10px 0px">
+            <div class="example collapse" style="width: 100%;overflow: auto;margin: 10px 0px">
                 <img class="img-thumbnail" src="images/Gurugram-2/GUR_Anisha_11.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-2/GUR_Anisha_12.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-2/GUR_Anisha_13.jpg">
@@ -146,14 +152,14 @@
                 <img class="img-thumbnail" src="images/Gurugram-2/GUR_Anisha_15.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-2/GUR_Anisha_16.jpg">
             </div>
-            <div class="example" style="display: inline-flex;width: 100%;overflow: auto;margin: 10px 0px">
+            <div class="example collapse" style="width: 100%;overflow: auto;margin: 10px 0px">
                 <img class="img-thumbnail" src="images/Gurugram-2/GUR_Anisha_17.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-2/GUR_Anisha_18.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-2/GUR_Anisha_19.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-2/GUR_Anisha_20.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-2/GUR_Anisha_21.jpg">
             </div>
-            <div class="example" style="display: inline-flex;width: 100%;overflow: auto;margin: 10px 0px">
+            <div class="example collapse" style="width: 100%;overflow: auto;margin: 10px 0px">
                 <img class="img-thumbnail" src="images/Gurugram-2/GUR_Anisha_22.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-2/GUR_Anisha_23.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-2/GUR_Anisha_24.jpg">
@@ -164,14 +170,14 @@
             </div>
         </div>
         <div id="dwellers-3" style="background: white;">
-            <nav class="navbar navbar-expand-md bg-light sticky-top" style="justify-content: space-between;top:80px;height: 50px;box-shadow: 0px 2px 10px 1px gray;">
+          <nav class="navbar navbar-expand-md bg-light sticky-top" style="justify-content: space-between;top:80px;height: 60px;overflow: auto;">
                 <ul class="navbar-nav ">
                   <li class="nav-item">
-                    <a  class="navbar-brand" style="color: grey;font-size: 18px;">Mala Kalra - Gurugram</a>
+                    <a  class="navbar-brand" style="font-size: 20px;" onclick="openDiv('dwellers-3')">Mala Kalra - Gurugram</a>
                   </li>
                   </ul>
                   </nav>
-            <div class="example" style="display: inline-flex;width: 100%;overflow: auto;margin: 10px 0px;">
+            <div class="example collapse" style="width: 100%;overflow: auto;margin: 10px 0px;">
                 <img class="img-thumbnail" src="images/Gurugram-3/GUR_Mala Kalra_01.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-3/GUR_Mala Kalra_03.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-3/GUR_Mala Kalra_04.jpg">
@@ -182,7 +188,7 @@
                 <img class="img-thumbnail" src="images/Gurugram-3/GUR_Mala Kalra_36.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-3/GUR_Mala Kalra_37.jpg">
             </div>
-            <div class="example" style="display: inline-flex;width: 100%;overflow: auto;margin: 10px 0px">
+            <div class="example collapse" style="width: 100%;overflow: auto;margin: 10px 0px">
                 <img class="img-thumbnail" src="images/Gurugram-3/GUR_Mala Kalra_07.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-3/GUR_Mala Kalra_08.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-3/GUR_Mala Kalra_09.jpg">
@@ -194,7 +200,7 @@
                 <img class="img-thumbnail" src="images/Gurugram-3/GUR_Mala Kalra_17.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-3/GUR_Mala Kalra_18.jpg">
             </div>
-            <div class="example" style="display: inline-flex;width: 100%;overflow: auto;margin: 10px 0px">
+            <div class="example collapse" style="width: 100%;overflow: auto;margin: 10px 0px">
                 <img class="img-thumbnail" src="images/Gurugram-3/GUR_Mala Kalra_19.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-3/GUR_Mala Kalra_20.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-3/GUR_Mala Kalra_21.jpg">
@@ -204,7 +210,7 @@
                 <img class="img-thumbnail" src="images/Gurugram-3/GUR_Mala Kalra_25.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-3/GUR_Mala Kalra_38.jpg">
             </div>
-            <div class="example" style="display: inline-flex;width: 100%;overflow: auto;margin: 10px 0px">
+            <div class="example collapse" style="width: 100%;overflow: auto;margin: 10px 0px">
                 <img class="img-thumbnail" src="images/Gurugram-3/GUR_Mala Kalra_26.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-3/GUR_Mala Kalra_27.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-3/GUR_Mala Kalra_28.jpg">
@@ -212,24 +218,23 @@
                 <img class="img-thumbnail" src="images/Gurugram-3/GUR_Mala Kalra_30.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-3/GUR_Mala Kalra_31.jpg">
             </div>
-            <div class="example" style="display: inline-flex;width: 100%;overflow: auto;margin: 10px 0px">
+            <div class="example collapse" style="width: 100%;overflow: auto;margin: 10px 0px">
                 <img class="img-thumbnail" src="images/Gurugram-3/GUR_Mala Kalra_06.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-3/GUR_Mala Kalra_32.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-3/GUR_Mala Kalra_33.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-3/GUR_Mala Kalra_39.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-3/GUR_Mala Kalra_40.jpg">
-                <img class="img-thumbnail" src="images/Gurugram-3/GUR_Mala Kalra_42.jpg">
             </div>
         </div>
         <div id="dwellers-4" style="background: white;">
-            <nav class="navbar navbar-expand-md bg-light sticky-top" style="justify-content: space-between;top:80px;height: 50px;box-shadow: 0px 2px 10px 1px gray;">
+          <nav class="navbar navbar-expand-md bg-light sticky-top" style="justify-content: space-between;top:80px;height: 60px;overflow: auto;">
                 <ul class="navbar-nav ">
                   <li class="nav-item">
-                    <a  class="navbar-brand" style="color: grey;font-size: 18px;">Alokesh Phukan - Gurugram</a>
+                    <a  class="navbar-brand" style="font-size: 20px;" onclick="openDiv('dwellers-4')">Alokesh Phukan - Gurugram</a>
                   </li>
                   </ul>
                   </nav>
-            <div class="example" style="display: inline-flex;width: 100%;overflow: auto;margin: 10px 0px;">
+            <div class="example collapse" style="width: 100%;overflow: auto;margin: 10px 0px;">
                 <img class="img-thumbnail" src="images/Gurugram-1/living1.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-1/living2.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-1/living3.jpg">
@@ -244,14 +249,14 @@
             </div>
         </div>
         <div id="dwellers-5" style="background: white;">
-            <nav class="navbar navbar-expand-md bg-light sticky-top" style="justify-content: space-between;top:80px;height: 50px;box-shadow: 0px 2px 10px 1px gray;">
+          <nav class="navbar navbar-expand-md bg-light sticky-top" style="justify-content: space-between;top:80px;height: 60px;overflow: auto;">
                 <ul class="navbar-nav ">
                   <li class="nav-item">
-                    <a  class="navbar-brand" style="color: grey;font-size: 18px;">Emera - Kanpur</a>
+                    <a  class="navbar-brand" style="font-size: 20px;" onclick="openDiv('dwellers-5')">Emera - Kanpur</a>
                   </li>
                   </ul>
                   </nav>
-            <div class="example" style="display: inline-flex;width: 100%;overflow: auto;margin: 10px 0px;">
+            <div class="example collapse" style="width: 100%;overflow: auto;margin: 10px 0px;">
                 <img class="img-thumbnail" src="images/Gurugram-5/img-3.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-5/img-4.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-5/img-5.jpg">
@@ -274,7 +279,7 @@
                 <img class="img-thumbnail" src="images/Gurugram-5/img-24.jpg">
 
             </div>
-            <div class="example" style="display: inline-flex;width: 100%;overflow: auto;margin: 10px 0px">
+            <div class="example collapse" style="width: 100%;overflow: auto;margin: 10px 0px">
                 <img class="img-thumbnail" src="images/Gurugram-5/img-1.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-5/img-2.jpg">
                 <img class="img-thumbnail" src="images/Gurugram-5/img-16.jpg">
@@ -288,49 +293,26 @@
 
             </div>
         </div>
-        <!-- <div id="dwellers-6" style="background: white;">
-            <nav class="navbar navbar-expand-md bg-light sticky-top" style="justify-content: space-between;top:80px;height: 50px;box-shadow: 0px 2px 10px 1px gray;">
-                <ul class="navbar-nav ">
-                  <li class="nav-item">
-                    <a  class="navbar-brand" style="color: grey;font-size: 18px;">Akansha - Moti Vihar - Kanpur</a>
-                  </li>
-                  </ul>
-                  </nav>
-            <div class="example" style="display: inline-flex;width: 100%;overflow: auto;margin: 10px 0px;">
-                <img class="img-thumbnail" src="images/Gurugram-5/img-3.jpg">
-            </div>
-            <div class="example" style="display: inline-flex;width: 100%;overflow: auto;margin: 10px 0px">
-                <img class="img-thumbnail" src="images/Gurugram-5/img-1.jpg">
-            </div>
-        </div> -->
-<div id="blackFrame" class="container-fluid black-frame black-frame-container-hidden">
-    <div class="container black-frame-container black-frame-container-hidden">
-      <nav class="navbar navbar-expand-md bg-light sticky-top" style="justify-content: space-between;padding: 5px 3px;width: 100%;border-radius: 5px;position: relative;">
-        <ul class="navbar-nav ">
-          <li class="nav-item">
-            <a class="navbar-brand" style="color: gold;font-size: 18px;">Speak to a Designer</a>
-          </li>
-          </ul>
-          <ul class="navbar-nav ">
-            <li class="nav-item">
-              <i class="fa fa-times" style="font-size: 40px;float: right;" aria-hidden="true" onclick="closeBlackFrame()"></i>
-            </li>
-            </ul>
-          </nav>
-       <div id="form" style="display: inline-block;">
-        <label>Name :</label>
-        <input type="text" class="form-control" placeholder="Name">
-        <label>Email :</label>
-        <input type="text" class="form-control" placeholder="Email">
-        <label>Phone No. :</label>
-        <input type="tel" id="mobile" class="form-control" placeholder="Phone No.">
-        <label>Property Name/Address :</label>
-        <input type="text" class="form-control" placeholder="Property Name/Address">
-        <br>
-        <button class="btn btn-success form-control">Book Online Consultation</button> 
-        </div>
-    </div>
-</div>
+        <div id="blackFrame" class="container-fluid black-frame black-frame-container-hidden">
+          <div class="container black-frame-container black-frame-container-hidden">
+              <div style="width: 100%;display: inline-flex;">
+                <h4 style="width: 100%;">Speak to the Designer</h4>
+                <i class="fa fa-times" style="font-size: 40px;float: right;" aria-hidden="true" onclick="closeBlackFrame()"></i>
+              </div>
+             <div id="form" style="display: inline-block;">
+              <label>Name :</label>
+              <input type="text" class="form-control" placeholder="Name">
+              <label>Email :</label>
+              <input type="text" class="form-control" placeholder="Email">
+              <label>Phone No. :</label>
+              <input type="tel" id="mobile" class="form-control" placeholder="Phone No.">
+              <label>Property Name/Address :</label>
+              <input type="text" class="form-control" placeholder="Property Name/Address">
+              <br>
+              <button class="btn btn-success form-control">Book Online Consultation</button> 
+              </div>
+          </div>
+      </div>
 <footer style="position: relative;
 left: 0;
 bottom: 0;
@@ -340,26 +322,20 @@ color: white;
 text-align: left;padding:0px;z-index: 9998;">
 <div class="row" style="margin: 0px;">
   <div class="col-xl-4 col-lg-4 col-md-4" style="padding:20px">
-    <!-- <a class="navbar-brand" href="#" style="padding:0px;margin: 0px;">
-      <img src="images/logo.png" alt="Logo" style="width:70px;">
-    </a>
-    <a class="navbar-brand" id="headLink" href="#banner" style="color: gray;">Dwellings</a>
-    <br> --> 
     <div style="display: inline-flex;width: 100%;">
-    <a class="navbar-brand" href="#" style="padding:0px;margin: 0px;">
-          <img src="images/logo3.png" alt="Logo" style="width:170px;height: 71px;">
+    <a class="" href="#" style="padding:0px;margin: 0px;">
+          <img src="images/logo3.png" href="index.html" alt="Logo" style="width:170px;height: 71px;">
         </a>
-      <!-- <a class="navbar-brand" id="headLink" href="#banner" style="color: gold;padding: 0px;margin: 0px;font-size: 28px;">Dwellings</a> 
-    
-      <div style="float: left;width: 60%;color: gray;"><span style="color: grey;font-size: 17px;text-align: right;">Reimaging your space</span></div>-->
       <div style="width: 100%;text-align:right;"><i class="fa fa-facebook-square" aria-hidden="true" style="color: gray;font-size: 24px;cursor: pointer;"></i>&nbsp;&nbsp;&nbsp;<i class="fa fa-instagram" style="color: gray;font-size: 24px;cursor: pointer;" aria-hidden="true"></i>&nbsp;&nbsp;&nbsp;<a onclick="showBlackFrame()"><i class="fa fa-envelope" style="color: gray;font-size: 22px;cursor: pointer;" aria-hidden="true"></i>&nbsp;&nbsp;&nbsp;</a></div>
   </div>
   </div>
   <div class="col-sm-12 d-xs-flex d-sm-none" style="border-bottom: 1px solid gray;height: 2px;"></div>
   <div class="col-xl-4 col-lg-4 col-md-4" style="padding:20px">
     <h6 style="color: gray;margin-bottom: 0px;font-size: 18px;">Company</h6>
+    <a class="nav-link navigation-link" style ="font-size: 16px;padding:20px 0px 10px 0px;" href="index.html">Home</a>
+    <a class="nav-link navigation-link" style ="font-size: 16px;padding:20px 0px 10px 0px;" href="offering.html">Offerings</a>
     <a class="nav-link dropdown-toggle navigation-link" style ="font-size: 16px;color: gray;padding:10px 0px;cursor: pointer;" onclick="toggleDownFoot('dropdownMenu3')">
-      Offerings  Cities
+      Cities
     </a>
     <div id="dropdownMenu3" class="dropdown-menu" style="top:30%;left:2%;position: absolute;right:0;font-size:14px;width: 30%;min-width: 5em;">
       <a class="dropdown-item navigation-link">Delhi</a>
@@ -368,9 +344,10 @@ text-align: left;padding:0px;z-index: 9998;">
       <a class="dropdown-item navigation-link">Ghaziabad</a>
       <a class="dropdown-item navigation-link">Kanpur</a>
     </div>
+    <a class="nav-link navigation-link" style ="font-size: 16px;padding:10px 0px;" href="aboutUs.html">About Us</a>
     <a class="nav-link navigation-link" style ="font-size: 16px;padding:10px 0px;" href="dwellers.html">Dwellers</a>
-    <a id="toggleLink1" class="nav-link navigation-link" style ="font-size: 16px;padding:10px 0px;" href="index.html">How we work ?</a>
-    <a id="toggleLink2" class="nav-link navigation-link" style ="font-size: 16px;padding:10px 0px;" href="index.html">Why Dwellings ?</a>
+    <a id="toggleLink1" class="nav-link navigation-link" style ="font-size: 16px;padding:10px 0px;" href="index.html#aboutUs">How we work ?</a>
+    <a id="toggleLink2" class="nav-link navigation-link" style ="font-size: 16px;padding:10px 0px;" href="index.html#works">Why Dwellings ?</a>
     <a class="nav-link navigation-link" style ="font-size: 16px;padding:10px 0px;" href="faq.html">FAQ's</a>
   </div>
   <div class="col-sm-12 d-xs-flex d-sm-none" style="border-bottom: 1px solid gray;height: 2px;"></div>

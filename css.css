@@ -14,19 +14,18 @@ body {
             }
             .btn-custom{
                 background-color: gold;
-                height: 40px;
-                border-radius: 27px;
+                height: 50px;
+                border-radius: 25px;
                 color: black;
                 font-size: 16px;
                 font-weight: 500;
                 letter-spacing: 1px;
-                line-height: 40px;
+                line-height: 50px;
                 text-transform: uppercase;
                 text-align: center;
                 width: 200px;
                 margin: 40px auto;
                 cursor: pointer;
-                box-shadow: 0px 0px 7px 3px #d5d836a6;
             }
             .btn-custom:hover{
                 
@@ -64,7 +63,6 @@ body {
                 background: white;
                 width: 80%;
                 border-radius:10px;
-                box-shadow: 0px 0px 7px 3px gold;
                 padding:0px 10px 10px 10px;
                 margin: auto;
                 animation: slide 1s ease 3.5s forwards;
@@ -155,7 +153,7 @@ border-color:gold;
 }
 .progressbar li.warning:before{
     font-family: 'FontAwesome';
-    content: '\f071';
+    content: '\f0e3';
     font-size: x-large;
 }
 .progressbar li.login:before{
@@ -236,7 +234,7 @@ visibility: visible;
   display: inline-block;
 }
 .content h3{
-    color: gray;
+    color: black;
 }
 .content h5{
     color: gray;
@@ -286,4 +284,5 @@ visibility: visible;
   /* Hide scrollbar for IE and Edge */
   .example {
     -ms-overflow-style: none;
+    display: none;
   }
