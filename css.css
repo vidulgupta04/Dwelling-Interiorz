@@ -27,9 +27,6 @@ body {
                 margin: 40px auto;
                 cursor: pointer;
             }
-            .btn-custom:hover{
-                
-            }
             .about-us-div{
                 text-align: center;
                 border: 5px solid gold;
@@ -43,9 +40,6 @@ body {
                 position: absolute;
                 top:60px;
                 border: 1px dashed gray;
-            }
-            .about-us-div:hover{
-                
             }
             .black-frame{
                 height: 100%;
@@ -61,7 +55,7 @@ body {
                 top: 10%;
                 text-align: center;
                 background: white;
-                width: 80%;
+                width: 310px;
                 border-radius:10px;
                 padding:0px 10px 10px 10px;
                 margin: auto;
@@ -131,7 +125,9 @@ border-color:gold;
 .progressbar li span{
   color: grey;
 }
-.step{}
+.step{
+  /*Custome Css use*/
+}
 .step::before{
     border-color: gold !important;
 }
