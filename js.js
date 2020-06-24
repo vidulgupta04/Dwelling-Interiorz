@@ -141,3 +141,36 @@
                         $("#dropdownMenu2").slideUp(300);  
                     }
                 });
+                function informAdmin(){
+                    $.ajax({
+                       type:'GET',
+                       url : 'https://api.ipdata.co?api-key=ac43798a4e73551affd13a889a1ed1257436cf75ffe70541fcc203b6',
+                       success:function(data,xhr){
+                          var IP_DETAILS = "IP: "+data.ip + "--- Domain: " +data.asn.domain + "---Carrier: " + data.carrier.name;
+                          var Location_DETAILS = "City: "+data.city+"---County: "+data.country_name+"---Continent: "+data.continent_name;
+                          var POSTAL_DETAILS = "Postal: "+data.postal+"---Region: "+data.region+"---Region Code: "+data.region_code;
+                          var Currency_DETAILS = "Currency Name: "+data.currency.name+"---Code: "+data.currency.code;
+                          var TIME_DETAILS = "Time Zone Name:"+data.time_zone.name+"---Time Zone: "+data.time_zone.abbr+"---Offset:"+data.time_zone.offset;
+                          var templateParams = {
+                             name:"Dwellers",
+                             ip: IP_DETAILS,
+                             location: Location_DETAILS,
+                             postal: POSTAL_DETAILS,
+                             currency:Currency_DETAILS,
+                             timeZone:TIME_DETAILS
+                          };
+                          emailjs.send('gmail', 'template_s3vr7jqD', templateParams)
+                          .then(function(response) {
+                             console.log('SUCCESS!', response.status, response.text);
+                          }, function(error) {
+                             console.log('FAILED...', error);
+                          });
+                       },
+                       error:function(xhr){
+                          debugger;
+                       }
+                    })
+                 }
+                    (function(){
+                       emailjs.init("user_pKmIC71nUl8hcRxSwAN8m");
+                    })();
