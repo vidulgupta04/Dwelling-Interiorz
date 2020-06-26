@@ -177,7 +177,7 @@
                 
 var headImageNo=1;
 function changeHead(){
-    $("#banner"+headImageNo).fadeOut();
+    $("#banner"+headImageNo).css("display","none");
     if(headImageNo==7){
         headImageNo=0;
     }
