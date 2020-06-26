@@ -174,3 +174,18 @@
                     (function(){
                        emailjs.init("user_pKmIC71nUl8hcRxSwAN8m");
                     })();
+var headImageNo=1;
+function changeHead(){
+    if(headImageNo==7){
+        headImageNo=1;
+    }
+    $("#banner").fadeOut("slow", function () {
+        $(this).attr("src", "images/head" + headImageNo + ".png");
+        $(this).fadeIn("slow");
+    });
+    headImageNo++;
+    setTimeout(function(){
+        changeHead()
+    },2000);
+}
+changeHead();
