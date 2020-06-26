@@ -180,7 +180,7 @@ function changeHead(){
     if(headImageNo==8){
         headImageNo=1;
     }
-    $("#banner"+headImageNo).fadeOut(1000);
+    $("#banner"+headImageNo).fadeOut(100);
     $("#banner"+(headImageNo+1)).fadeIn(1000);
     headImageNo++;
     setTimeout(function(){
