@@ -186,6 +186,6 @@ function changeHead(){
     headImageNo++;
     setTimeout(function(){
         changeHead()
-    },2000);
+    },3000);
 }
 changeHead();
