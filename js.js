@@ -1,9 +1,11 @@
  function toggleMenu(control){
                 var toggleMenu1 = document.getElementById("toggleMenu1");
                 if(toggleMenu1.classList.contains('d-none')){
-                    toggleMenu1.classList.remove('d-none')
+                    toggleMenu1.classList.remove('d-none');
+                    $(".headBack").css("top","245px")
                 }else{
                     toggleMenu1.classList.add('d-none')
+                    $(".headBack").css("top","87px")
                 }
                 var toggleMenu2 = document.getElementById("toggleMenu2");
                 if(toggleMenu2.classList.contains('d-none')){
