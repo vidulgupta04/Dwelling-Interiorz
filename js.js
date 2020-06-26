@@ -186,6 +186,17 @@ function changeHead(){
          changeHead()
     },3000);
 }
+function displayAboutUs(){
+    $("#aboutUsContent").slideDown(1500);
+  }
+  function displayWorks(){
+    $("#worksContent").slideDown(1500);
+    $("#worksContent").css("display","inline-flex");
+  }
+  function displayTestimonies(){
+    $("#testimonies").slideDown(1500);
+    $("#testimonies").css("display","inline-flex");
+  }
 $( document ).ready(function() {
     changeHead();
 });
