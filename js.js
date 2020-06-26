@@ -177,12 +177,11 @@
                 
 var headImageNo=1;
 function changeHead(){
-    if(headImageNo==8){
-        headImageNo=1;
+    $("#banner"+headImageNo).fadeOut();
+    if(headImageNo==7){
+        headImageNo=0;
     }
-    $("#banner"+headImageNo).fadeOut(100);
-    $("#banner"+(headImageNo+1)).fadeIn(1000);
-    headImageNo++;
+    $("#banner"+(++headImageNo)).fadeIn(1000);
     setTimeout(function(){
          changeHead()
     },3000);
