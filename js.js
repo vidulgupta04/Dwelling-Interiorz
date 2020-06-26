@@ -188,4 +188,6 @@ function changeHead(){
         changeHead()
     },3000);
 }
-changeHead();
+$( document ).ready(function() {
+    changeHead();
+});
