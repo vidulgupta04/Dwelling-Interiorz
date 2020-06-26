@@ -195,9 +195,9 @@ function changeHead(){
     if(headImageNo==8){
         headImageNo=1;
     }
-    $("#banner").fadeOut("slow", function () {
+    $("#banner").fadeOut(500, function () {
         $(this).attr("src", "images/head" + headImageNo + ".png");
-        $(this).fadeIn("slow");
+        $(this).fadeIn(1500);
         headImageNo++;
     });
     setTimeout(function(){
