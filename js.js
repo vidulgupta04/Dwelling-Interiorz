@@ -175,34 +175,17 @@
                        emailjs.init("user_pKmIC71nUl8hcRxSwAN8m");
                     })();
                 
-var img1= new Image();
-img1.src="images/head1.png";
-var img2= new Image();
-img2.src="images/head2.png";
-var img3= new Image();
-img3.src="images/head3.png";
-var img4= new Image();
-img4.src="images/head4.png";
-var img5= new Image();
-img5.src="images/head5.png";
-var img6= new Image();
-img6.src="images/head6.png";
-var img7= new Image();
-img7.src="images/head7.png";
-
 var headImageNo=1;
 function changeHead(){
     if(headImageNo==8){
         headImageNo=1;
     }
-    $("#banner").fadeOut(500, function () {
-        $(this).attr("src", "images/head" + headImageNo + ".png");
-        $(this).fadeIn(1500);
-        headImageNo++;
-    });
+    $("#banner"+headImageNo).fadeOut(1000);
+    $("#banner"+(headImageNo+1)).fadeIn(1000);
+    headImageNo++;
     setTimeout(function(){
-        changeHead()
-    },5000);
+         changeHead()
+    },3000);
 }
 $( document ).ready(function() {
     changeHead();
