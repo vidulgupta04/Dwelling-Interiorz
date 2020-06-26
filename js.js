@@ -99,7 +99,7 @@
                 $("#"+element+" .example").slideUp(300);
                }
             }
-            $("#toggleLink1,#toggleLink2").click(function() {
+            $("#toggleLink1,#toggleLink2,#toggleLink3").click(function() {
                 var sectionTo = $(this).attr('href');
                 $('html, body').animate({
                     scrollTop: $(sectionTo).offset().top
