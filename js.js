@@ -195,14 +195,14 @@ function changeHead(){
     if(headImageNo==8){
         headImageNo=1;
     }
-    $("#banner").fadeOut(1000, function () {
+    $("#banner").fadeOut("slow", function () {
         $(this).attr("src", "images/head" + headImageNo + ".png");
-        $(this).fadeIn(1000);
+        $(this).fadeIn("slow");
         headImageNo++;
     });
     setTimeout(function(){
         changeHead()
-    },3000);
+    },5000);
 }
 $( document ).ready(function() {
     changeHead();
